@@ -6,7 +6,7 @@ export function waLink(msg) {
 
 export const NAV_LINKS = [
   { label: 'Inicio', to: '/' },
-  { label: 'Catálogo (17)', to: '/catalogo' },
+  { label: 'Catálogo (18)', to: '/catalogo' },
   { label: 'Demo Interactiva', to: '/funciones' },
   { label: 'Videos & Música', to: '/videos-musica' },
   { label: 'Precios y Combos', to: '/precios' },
@@ -19,11 +19,11 @@ export const AUDIO_GUIDES = {
     title: 'Bienvenida Oficial + Canción CyP',
     subtitle: 'Narrador comercial y tema original de CyP Invitaciones',
     src: '/assets/presentacion_cyp.mp3',
-    script: 'Bienvenido a CyP Invitaciones para Eventos. Explora 17 diseños reales en vivo para bodas, XV años, bautizos y cumpleaños con sobre animado, QR de Yape/Plin, grupo de WhatsApp para fotos, GPS y confirmación directa a tu celular.',
+    script: 'Bienvenido a CyP Invitaciones para Eventos. Explora 18 diseños reales en vivo para bodas, XV años, bautizos y cumpleaños con sobre animado, QR de Yape/Plin, grupo de WhatsApp para fotos, GPS y confirmación directa a tu celular.',
   },
   '/catalogo': {
     title: 'Guía del Catálogo en Vivo',
-    subtitle: 'Cómo probar los 17 diseños reales antes de pedir',
+    subtitle: 'Cómo probar los 18 diseños reales antes de pedir',
     src: '/assets/audio/guia_catalogo.mp3',
     script: 'Filtra por tu evento —Boda, XV años, Bautizo o Cumpleaños— y toca «Probar en vivo» para abrir la invitación real en tu celular. Si tu evento aún no está aquí, accede a la Promo Primer Modelo.',
   },
@@ -60,7 +60,7 @@ export const AUDIO_GUIDES = {
 };
 
 export const CATEGORIES = [
-  { id: 'all', label: 'Todo (17)' },
+  { id: 'all', label: 'Todo (18)' },
   { id: 'bodas', label: 'Bodas' },
   { id: 'xv', label: 'XV años' },
   { id: 'bautizos', label: 'Bautizos' },
@@ -82,6 +82,7 @@ export const PROJECTS = [
   { id: 'xv-luciana', title: 'XV años de Luciana', category: 'xv', categoryLabel: 'XV años', tag: 'Destacado', url: 'https://invitacion-de-valiente-copia.vercel.app/', img: '/assets/card_xv_princesa.webp', styleNote: 'Temática de gala con música, galería y confirmación', featured: true },
   { id: 'xv-camila', title: 'XV años de Camila', category: 'xv', categoryLabel: 'XV años', tag: 'Elegante', url: 'https://15-de-camila.netlify.app/', img: '/assets/card_xv_azul.webp', styleNote: 'Estilo azul noche y dorado con confirmación a WhatsApp', featured: false },
   { id: 'xv-arlene-dafne', title: 'XV años de Arlene Dafne', category: 'xv', categoryLabel: 'XV años', tag: 'Moderno', url: 'https://invitacion-de-15-arlene-dafne.netlify.app/', img: '/assets/card_xv_lila.webp', styleNote: 'Paleta lila floral con itinerario y ubicación exacta', featured: false },
+  { id: 'xv-evelyn', title: 'XV años de Evelyn', category: 'xv', categoryLabel: 'XV años', tag: 'Nuevo', url: 'https://15-de-evelyn.vercel.app/', img: '/assets/card_xv_evelyn.webp', styleNote: 'Gala dorada champagne con música, galería y confirmación', featured: true },
   { id: 'bautizo-italo-gael', title: 'Bautizo de Italo Gael', category: 'bautizos', categoryLabel: 'Bautizo', tag: 'Tierno', url: 'https://bautizo-italo-gael.netlify.app/', img: '/assets/card_bautizo.webp', styleNote: 'Diseño angelical en tonos crema y dorado', featured: true },
   { id: 'cumple-endrick-safari', title: 'Endrick Gael · 2 añitos y Cortapelo', category: 'cumpleanos', categoryLabel: 'Cumpleaños', tag: 'Infantil', url: 'https://invitacion-endrick-safari.vercel.app/', img: '/assets/card_cumple_safari.webp', styleNote: 'Temática safari infantil con mapa, QR y padrinos', featured: true },
   { id: 'cumple-hulk', title: 'Cumpleaños Florencio Cupé "Hulk"', category: 'cumpleanos', categoryLabel: 'Cumpleaños', tag: 'Homenaje', url: 'https://invitacion-hulk.vercel.app/', img: '/assets/card_cumple_rustico.webp', styleNote: 'Edición campestre y gallera personalizada al 100%', featured: false },

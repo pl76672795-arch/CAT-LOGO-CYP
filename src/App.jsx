@@ -5,6 +5,8 @@ import { AudioProvider } from './components/AudioContext';
 import LuxuryBg from './components/LuxuryBg';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import FloatingAudioBtn from './components/FloatingAudioBtn';
+import ScrollProgress from './components/ScrollProgress';
 import Home from './pages/Home';
 import Catalogo from './pages/Catalogo';
 import Funciones from './pages/Funciones';
@@ -52,12 +54,14 @@ export default function App() {
       <AudioProvider>
         <ScrollToTop />
         <div className="relative flex min-h-screen flex-col">
+          <ScrollProgress />
           <LuxuryBg />
           <Navbar />
           <main className="flex-1">
             <AnimatedRoutes />
           </main>
           <Footer />
+          <FloatingAudioBtn />
         </div>
       </AudioProvider>
     </BrowserRouter>

@@ -47,7 +47,7 @@ export default function Home() {
                   to="/catalogo"
                   className="btn-gold inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-extrabold"
                 >
-                  <span>Explorar 17 Diseños en Vivo</span>
+                  <span>Explorar 18 Diseños en Vivo</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <a
@@ -145,7 +145,7 @@ export default function Home() {
               to="/catalogo"
               className="inline-flex items-center gap-2 rounded-full border border-amber-300/40 bg-amber-300/10 px-6 py-3 text-xs font-bold text-goldGlow transition hover:bg-amber-300/20"
             >
-              <span>Ver los 17 modelos completos</span>
+              <span>Ver los 18 modelos completos</span>
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>

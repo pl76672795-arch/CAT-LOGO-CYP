@@ -32,7 +32,7 @@ export default function Catalogo() {
           <div className="lg:col-span-7">
             <span className="text-xs font-bold uppercase tracking-[0.24em] text-goldGlow">Portafolio Oficial en Vivo</span>
             <h1 className="mt-2 font-display text-4xl font-bold text-white sm:text-5xl">
-              17 Invitaciones Reales listas para probar
+              18 Invitaciones Reales listas para probar
             </h1>
             <p className="mt-3 max-w-2xl text-sm text-slate-300">
               Filtra por categoría o busca por estilo. Cada tarjeta abre una invitación real funcionando en vivo en tu celular.

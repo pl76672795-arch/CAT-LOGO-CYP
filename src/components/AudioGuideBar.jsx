@@ -10,13 +10,13 @@ function fmt(sec) {
 }
 
 export default function AudioGuideBar() {
-  const { currentGuide, isPlaying, musicMode, currentTime, duration, togglePlay, seekTo } = useAudioGuide();
+  const { currentGuide, isPlaying, musicMode, currentTime, duration, togglePlay } = useAudioGuide();
   const [showScript, setShowScript] = useState(false);
 
-  const pct = duration ? (currentTime / duration) * 100 : 0;
+  const pct = duration ? Math.min(100, Math.max(0, (currentTime / duration) * 100)) : 0;
 
   return (
-    <div className={`glass-panel rounded-3xl p-4 sm:p-5 border-amber-300/30 shadow-goldGlow ${isPlaying ? 'is-playing' : ''}`}>
+    <div className={`glass-panel rounded-3xl p-4 sm:p-5 border-amber-300/35 shadow-goldGlow ${isPlaying ? 'is-playing' : ''}`}>
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-3.5">
           <button
@@ -31,7 +31,7 @@ export default function AudioGuideBar() {
           <div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-goldGlow">
-                {musicMode ? 'Música Continua ♪' : isPlaying ? 'Audio Guía en Vivo' : 'Audio Guía Automática'}
+                {musicMode ? 'Música Continua ♪' : isPlaying ? 'Audio Guía en Vivo' : 'Toca Play para escuchar'}
               </span>
               <span className="eq-bars text-goldGlow" aria-hidden="true">
                 <span /><span /><span /><span />
@@ -58,16 +58,11 @@ export default function AudioGuideBar() {
         </div>
       </div>
 
-      <div className="mt-3">
-        <input
-          type="range"
-          min="0"
-          max="100"
-          step="0.1"
-          value={pct}
-          onChange={(e) => seekTo(Number(e.target.value))}
-          className="gold-range w-full"
-          aria-label="Progreso del audio"
+      {/* Non-interactive visual progress bar so mobile scrolling NEVER scrubs the audio accidentally */}
+      <div className="mt-3.5 h-1.5 w-full overflow-hidden rounded-full bg-amber-300/15 pointer-events-none">
+        <div
+          className="h-full rounded-full bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-500 transition-[width] duration-200"
+          style={{ width: `${pct}%` }}
         />
       </div>
 
