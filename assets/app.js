@@ -183,7 +183,7 @@
               </button>
               <div>
                 <div class="flex items-center gap-2">
-                  <span class="text-[10px] font-bold uppercase tracking-[0.2em] ${isDark ? 'text-goldLight' : 'text-gold'}">Audio Guía</span>
+                  <span class="text-[10px] font-bold uppercase tracking-[0.2em] ${isDark ? 'text-goldLight' : 'text-gold'}">Audio Guía</span><span data-audio-status class="text-[10px] font-semibold opacity-75"></span>
                   <span class="eq-bars ${isDark ? 'text-goldLight' : 'text-gold'}" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
                 </div>
                 <p class="font-serif text-lg font-bold leading-snug ${isDark ? 'text-white' : 'text-emeraldDeep'}">${guide.title}</p>
@@ -258,9 +258,44 @@
 
       audio.addEventListener('play', syncUI);
       audio.addEventListener('pause', syncUI);
+      let musicMode = false;
+      const MUSIC_LOOP_SRC = 'assets/audio/musica_fondo_loop.mp3';
+      const OUTRO_START_SEC = 37.2;
+
       audio.addEventListener('ended', () => {
-        range.value = 0;
-        syncUI();
+        if (!musicMode) {
+          musicMode = true;
+          const badge = box.querySelector('[data-audio-status]');
+          if (badge) badge.textContent = 'Música continua activa ♪';
+          // Try dedicated continuous music file first; if not uploaded yet, loop the musical outro seamlessly
+          fetch(MUSIC_LOOP_SRC, { method: 'HEAD' })
+            .then(res => {
+              if (res.ok) {
+                audio.src = MUSIC_LOOP_SRC;
+                audio.loop = true;
+                audio.play().catch(() => {});
+              } else {
+                audio.src = guide.fallback || 'assets/presentacion_cyp.mp3';
+                audio.addEventListener('loadedmetadata', function jumpOutro() {
+                  audio.removeEventListener('loadedmetadata', jumpOutro);
+                  audio.currentTime = Math.min(OUTRO_START_SEC, Math.max(0, (audio.duration || 60) - 20));
+                  audio.play().catch(() => {});
+                });
+                if (audio.readyState >= 1) {
+                  audio.currentTime = Math.min(OUTRO_START_SEC, Math.max(0, (audio.duration || 60) - 20));
+                  audio.play().catch(() => {});
+                }
+              }
+            })
+            .catch(() => {
+              audio.currentTime = Math.min(OUTRO_START_SEC, Math.max(0, (audio.duration || 60) - 20));
+              audio.play().catch(() => {});
+            });
+        } else {
+          // Seamless loop of the musical section so the page never goes silent
+          audio.currentTime = audio.src.includes('musica_fondo_loop') ? 0 : Math.min(OUTRO_START_SEC, Math.max(0, (audio.duration || 60) - 20));
+          audio.play().catch(() => {});
+        }
       });
 
       audio.addEventListener('timeupdate', () => {
