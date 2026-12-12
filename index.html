@@ -1,30 +1,40 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CyP Invitaciones | Invitaciones Web Interactivas, Videos 3D y Música Personalizada</title>
-  <meta name="description" content="Invitaciones digitales interactivas con QR de Yape, QR de grupo WhatsApp para fotos y videos, GPS Google Maps, música y confirmación RSVP desde S/ 70. Videos MP4 3D a S/ 50, música original a S/ 20 y combos desde S/ 100." />
-    <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="CyP Invitaciones" />
+  <meta name="description" content="Catálogo oficial de CyP Invitaciones para Eventos. Prueba 17 diseños reales en vivo con QR de Yape/Plin, álbum grupal WhatsApp, GPS y RSVP. Web S/ 70, Video MP4 S/ 50, Combo VIP S/ 110." />
+  <link rel="icon" type="image/webp" href="assets/logo_cyp.webp" />
+  <link rel="apple-touch-icon" href="assets/logo_cyp.webp" />
+  <link rel="canonical" href="https://cyp-catalogo-evento.vercel.app/" />
+
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CyP Invitaciones para Eventos" />
   <meta property="og:url" content="https://cyp-catalogo-evento.vercel.app/" />
-  <meta property="og:title" content="CyP Invitaciones | Catálogo Digital para Todo Tipo de Eventos" />
-  <meta property="og:description" content="Invitaciones Web Interactivas con QR Yape/Plin, QR grupo WhatsApp para fotos, GPS y RSVP. Videos MP4 3D y Música Personalizada. ¡Prueba 17 diseños en vivo o sé nuestro 1.er Modelo desde S/ 50!" />
+  <meta property="og:title" content="CyP Invitaciones | Invitaciones Web Interactivas, Videos 3D y Música Personalizada" />
+  <meta property="og:description" content="Catálogo oficial de CyP Invitaciones para Eventos. Prueba 17 diseños reales en vivo con QR de Yape/Plin, álbum grupal WhatsApp, GPS y RSVP. Web S/ 70, Video MP4 S/ 50, Combo VIP S/ 110." />
   <meta property="og:image" content="https://cyp-catalogo-evento.vercel.app/assets/og_preview.jpg" />
   <meta property="og:image:secure_url" content="https://cyp-catalogo-evento.vercel.app/assets/og_preview.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Catálogo Digital CyP Invitaciones para Eventos" />
+  <meta property="og:locale" content="es_PE" />
+
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="CyP Invitaciones | Catálogo Digital para Todo Tipo de Eventos" />
-  <meta name="twitter:description" content="Invitaciones Web Interactivas, Videos MP4 3D y Música Personalizada para todo tipo de eventos. Prueba 17 diseños en vivo." />
+  <meta name="twitter:title" content="CyP Invitaciones | Invitaciones Web Interactivas, Videos 3D y Música Personalizada" />
+  <meta name="twitter:description" content="Catálogo oficial de CyP Invitaciones para Eventos. Prueba 17 diseños reales en vivo con QR de Yape/Plin, álbum grupal WhatsApp, GPS y RSVP. Web S/ 70, Video MP4 S/ 50, Combo VIP S/ 110." />
   <meta name="twitter:image" content="https://cyp-catalogo-evento.vercel.app/assets/og_preview.jpg" />
-  <link rel="icon" type="image/webp" href="assets/logo_cyp.webp" />
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -32,12 +42,12 @@
           colors: {
             ivory: '#FAF7F1',
             sand: '#F1E9DC',
-            emeraldDeep: '#111F17',
-            emeraldMid: '#1C3125',
+            emeraldDeep: '#0D1B14',
+            emeraldMid: '#162B20',
             gold: '#B88D3B',
             goldLight: '#E8CB8B',
-            ink: '#1C1814',
-            inkSoft: '#5D5349',
+            ink: '#1A1612',
+            inkSoft: '#5A5046',
             waGreen: '#25D366',
             waHover: '#1EBE5D',
             waDark: '#128C7E',
@@ -52,1755 +62,217 @@
       }
     };
   </script>
-  <style>
-    body {
-      background-color: #FAF7F1;
-      color: #1C1814;
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      overflow-x: hidden;
-    }
-    .gold-gradient {
-      background: linear-gradient(135deg, #E2C075 0%, #B88D3B 52%, #EED192 100%);
-    }
-    .gold-text {
-      background: linear-gradient(135deg, #F7E3B4 0%, #D5AA55 50%, #FAECC9 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .luxury-mesh {
-      background-image:
-        radial-gradient(at 88% 12%, rgba(184, 141, 59, 0.16) 0px, transparent 52%),
-        radial-gradient(at 10% 85%, rgba(17, 31, 23, 0.08) 0px, transparent 55%);
-    }
-    .phone-frame {
-      box-shadow: 0 36px 80px -20px rgba(17, 31, 23, 0.45), 0 0 0 1px rgba(232, 203, 139, 0.35);
-    }
-    .card-lift {
-      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
-    }
-    .card-lift:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 26px 48px -18px rgba(17, 31, 23, 0.22);
-    }
-    .img-zoom {
-      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .group:hover .img-zoom {
-      transform: scale(1.07);
-    }
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    details summary::-webkit-details-marker {
-      display: none;
-    }
-    details[open] .faq-chevron {
-      transform: rotate(180deg);
-    }
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-    }
-    @keyframes pulseRing {
-      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
-      70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-    }
-    .wa-btn {
-      background: linear-gradient(135deg, #25D366 0%, #1EBE5D 65%, #128C7E 100%);
-      color: #FFFFFF;
-    }
-    .wa-btn:hover {
-      background: linear-gradient(135deg, #22C55E 0%, #128C7E 100%);
-    }
-    .wa-pulse {
-      animation: pulseRing 2.6s infinite;
-    }
-    @keyframes barBounce {
-      0%, 100% { transform: scaleY(0.35); }
-      50% { transform: scaleY(1); }
-    }
-    .eq-bar {
-      animation: barBounce 1.1s ease-in-out infinite;
-      transform-origin: bottom;
-    }
-  </style>
+  <link rel="stylesheet" href="assets/styles.css" />
 </head>
-<body class="antialiased selection:bg-gold/25 selection:text-emeraldDeep">
+<body data-page="inicio" class="min-h-screen flex flex-col bg-ivory text-ink selection:bg-gold/30 selection:text-emeraldDeep">
+  <div id="site-header"></div>
 
-  <!-- Top Promo Bar -->
-  <div class="bg-emeraldDeep px-4 py-2 text-center text-[11px] sm:text-xs font-medium tracking-wide text-ivory border-b border-gold/25">
-    <span class="text-goldLight font-bold">✦ PROMO ACTIVA:</span>
-    Combos con hasta <strong class="text-goldLight">S/ 30 de ahorro</strong> · Envíos ilimitados · Pagas fácil con <strong>Yape o Plin</strong>
-  </div>
+  <main class="flex-1">
 
-  <!-- Sticky Header with Official Logo -->
-  <header class="sticky top-0 z-40 border-b border-gold/20 bg-ivory/95 backdrop-blur-md">
-    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-      <a href="#inicio" class="flex items-center gap-3 group">
-        <img
-          src="assets/logo_cyp.webp"
-          alt="Logo CyP Invitaciones para eventos"
-          class="h-11 w-11 rounded-full object-cover ring-2 ring-gold/70 shadow-sm transition group-hover:scale-105"
-        />
-        <div class="leading-tight">
-          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-emeraldDeep">CyP Invitaciones</span>
-          <span class="block text-[10px] font-bold uppercase tracking-[0.22em] text-gold">Para eventos · Perú</span>
-        </div>
-      </a>
-
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-inkSoft">
-        <a href="#que-incluye" class="hover:text-emeraldDeep transition">Demo Funciones</a>
-        <a href="#planes" class="hover:text-emeraldDeep transition">Precios y Combos</a>
-        <a href="#arma-tu-pedido" class="hover:text-emeraldDeep transition">Arma tu Pedido</a>
-        <a href="#catalogo" class="hover:text-emeraldDeep transition">Diseños en Vivo</a>
-        <a href="#primer-modelo" class="font-bold text-waDeep hover:text-waGreen transition">★ Promo 1.er Modelo</a>
-        <a href="#preguntas" class="hover:text-emeraldDeep transition">Preguntas</a>
-      </nav>
-
-      <a
-        href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20vi%20su%20cat%C3%A1logo%20y%20quiero%20cotizar%20una%20invitaci%C3%B3n%20para%20mi%20evento%20%E2%9C%A8"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="wa-btn inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-md shadow-waGreen/25 transition hover:brightness-105"
-      >
-        <svg class="h-4 w-4 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/>
-        </svg>
-        <span>Cotizar ahora</span>
-      </a>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section id="inicio" class="luxury-mesh relative overflow-hidden border-b border-gold/20">
-    <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-4 py-10 sm:px-6 lg:grid-cols-12 lg:py-16">
-      <div class="lg:col-span-7 space-y-5">
-        <div class="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-white/90 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-emeraldDeep shadow-sm">
-          <span class="h-2 w-2 rounded-full bg-gold"></span>
-          <span>Bodas · XV Años · Bautizos · Cumpleaños · Todo el Perú</span>
-        </div>
-
-        <h1 class="font-serif text-4xl font-bold leading-[1.05] tracking-tight text-emeraldDeep sm:text-5xl lg:text-[3.6rem]">
-          Tu invitación digital <span class="italic text-gold">de lujo</span>: interactiva, en 3D y con tu propia canción
-        </h1>
-
-        <p class="max-w-xl text-base leading-relaxed text-inkSoft sm:text-lg">
-          Olvídate de las tarjetas simples que nadie guarda. Diseñamos tu <strong>web interactiva a medida</strong> con sobre animado, <strong>QR de Yape/Plin</strong> para regalos, <strong>QR de grupo WhatsApp</strong> para recopilar fotos y videos del evento, GPS y confirmación directa a tu celular.
-        </p>
-
-        <div class="flex flex-wrap items-center gap-3 pt-1">
-          <a href="#planes" class="inline-flex items-center justify-center gap-2 rounded-full gold-gradient px-7 py-3.5 text-sm font-bold text-emeraldDeep shadow-md transition hover:brightness-105">
-            <span>Ver precios y combos</span>
-            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-          </a>
-          <a href="#catalogo" class="inline-flex items-center justify-center gap-2 rounded-full border border-emeraldDeep/25 bg-white px-6 py-3.5 text-sm font-semibold text-emeraldDeep transition hover:border-gold hover:bg-sand/50">
-            <span>Probar 17 diseños en vivo</span>
-          </a>
-        </div>
-
-        <!-- 4 Clear Price Anchors including Música Extra -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 max-w-xl">
-          <div class="rounded-2xl border border-gold/25 bg-white/90 p-3 text-center shadow-sm">
-            <span class="block text-[10px] font-bold uppercase tracking-wider text-inkSoft">Música Extra</span>
-            <span class="font-serif text-2xl font-bold text-emeraldDeep">S/ 20</span>
-          </div>
-          <div class="rounded-2xl border border-gold/25 bg-white/90 p-3 text-center shadow-sm">
-            <span class="block text-[10px] font-bold uppercase tracking-wider text-inkSoft">Video MP4</span>
-            <span class="font-serif text-2xl font-bold text-emeraldDeep">S/ 50</span>
-          </div>
-          <div class="rounded-2xl border border-gold/25 bg-white/90 p-3 text-center shadow-sm">
-            <span class="block text-[10px] font-bold uppercase tracking-wider text-inkSoft">Web Interactiva</span>
-            <span class="font-serif text-2xl font-bold text-emeraldDeep">S/ 70</span>
-          </div>
-          <div class="rounded-2xl border-2 border-gold bg-emeraldDeep p-3 text-center text-ivory shadow-md">
-            <span class="block text-[10px] font-bold uppercase tracking-wider text-goldLight">★ Combo VIP</span>
-            <span class="font-serif text-2xl font-bold text-white">S/ 110</span>
-          </div>
-        </div>
-
-        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs font-medium text-inkSoft">
-          <span class="inline-flex items-center gap-1.5"><span class="text-gold font-bold">✓</span> Envíos ilimitados por WhatsApp</span>
-          <span class="inline-flex items-center gap-1.5"><span class="text-gold font-bold">✓</span> 17 proyectos reales verificables</span>
-          <span class="inline-flex items-center gap-1.5"><span class="text-gold font-bold">✓</span> Pagas con Yape o Plin</span>
-        </div>
-      </div>
-
-      <!-- Interactive Live Phone Mockup -->
-      <div class="lg:col-span-5 flex flex-col items-center">
-        <div class="w-full max-w-[330px]">
-          <div class="phone-frame relative rounded-[2.6rem] bg-emeraldDeep p-2.5">
-            <div class="mx-auto mb-2 h-1.5 w-16 rounded-full bg-white/20"></div>
-            <div id="heroPhoneBg" class="relative h-[475px] w-full overflow-hidden rounded-[2rem] bg-emeraldDeep">
-              <img
-                id="heroBackdropImg"
-                src="assets/card_boda_olivo.webp"
-                alt="Vista previa de invitación digital"
-                class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-55"
-              />
-              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-emeraldDeep via-emeraldDeep/60 to-emeraldDeep/40"></div>
-              <div class="pointer-events-none absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-ivory">
-                <img src="assets/logo_cyp.webp" alt="CyP" class="mb-4 h-14 w-14 rounded-full object-cover ring-2 ring-goldLight/85 shadow-lg" />
-                <div class="w-full rounded-t-[6rem] border border-goldLight/55 bg-emeraldDeep/65 px-5 py-8 backdrop-blur-sm">
-                  <span id="heroCardCat" class="block text-[10px] font-bold uppercase tracking-[0.26em] text-goldLight">Boda · Demo en vivo</span>
-                  <p id="heroCardTitle" class="mt-2.5 font-serif text-3xl font-bold leading-tight text-white">Boda Alex &amp; Diana</p>
-                  <p id="heroCardNote" class="mt-2 text-xs text-ivory/85">Verde olivo, dorado editorial, música y movilidad</p>
-                  <div class="mx-auto mt-4 h-px w-14 bg-goldLight/60"></div>
-                  <span class="mt-4 inline-block rounded-full gold-gradient px-3.5 py-1 text-[10px] font-bold uppercase tracking-wider text-emeraldDeep">Interactiva · 100% Real</span>
-                </div>
-              </div>
-              <iframe
-                id="heroFrame"
-                title="Vista previa interactiva de invitación"
-                src="https://boda-alex-y-diana.netlify.app/"
-                class="relative z-10 h-full w-full border-0 bg-transparent"
-                loading="lazy"
-              ></iframe>
-            </div>
-          </div>
-
-          <div class="mt-4 flex flex-wrap justify-center gap-1.5" id="heroSwitcher"></div>
-          <div class="mt-2.5 flex items-center justify-center gap-3 text-xs">
-            <span id="heroActiveName" class="font-semibold text-emeraldDeep">Boda Alex &amp; Diana</span>
-            <span class="text-gold">·</span>
-            <a id="heroOpenFull" href="https://boda-alex-y-diana.netlify.app/" target="_blank" rel="noopener noreferrer" class="font-semibold text-gold underline decoration-gold/40 underline-offset-2 hover:text-emeraldDeep">
-              Abrir en pantalla completa ↗
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERACTIVE FEATURE SIMULATOR ("Mira cómo la viven tus invitados") -->
-  <section id="que-incluye" class="bg-emeraldDeep py-16 sm:py-20 text-ivory border-b border-gold/25">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="mx-auto max-w-2xl text-center reveal">
-        <span class="text-xs font-bold uppercase tracking-[0.24em] text-goldLight">Servicio Todo Incluido · Nivel Premium</span>
-        <h2 class="mt-2 font-serif text-3xl font-bold text-white sm:text-5xl">Toca cada función y mira lo que incluye tu Invitación Web</h2>
-        <p class="mt-3 text-sm sm:text-base text-ivory/75">
-          Mucho más que una tarjeta: herramientas reales pensadas para ahorrarte estrés, recibir regalos con elegancia y guardar cada recuerdo de tu fiesta.
-        </p>
-      </div>
-
-      <div class="mt-10 grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-        <!-- Left Interactive Feature Selector -->
-        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3" id="featureTabs"></div>
-
-        <!-- Right Interactive Mini-Phone Live Feature Preview -->
-        <div class="lg:col-span-5 flex justify-center">
-          <div class="w-full max-w-[330px] rounded-[2.4rem] border border-gold/40 bg-[#0B150F] p-3 shadow-2xl">
-            <div class="mx-auto mb-2.5 h-1.5 w-14 rounded-full bg-white/15"></div>
-            <div id="featureScreen" class="min-h-[380px] rounded-[1.8rem] bg-ivory p-5 text-ink flex flex-col justify-between transition-all duration-300"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pricing & Combos Section -->
-  <section id="planes" class="py-16 sm:py-20">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="mx-auto max-w-2xl text-center reveal">
-        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">Tarifas Transparentes · Pago Único</span>
-        <h2 class="mt-2 font-serif text-3xl font-bold text-emeraldDeep sm:text-5xl">Elige tu formato o ahorra hasta S/ 30 con nuestros Combos</h2>
-        <p class="mt-3 text-sm sm:text-base text-inkSoft">
-          Sin mensualidades ni límites de invitados. Combina tu invitación web interactiva, video MP4 en 3D y música personalizada.
-        </p>
-      </div>
-
-      <!-- Featured Combos Row -->
-      <div class="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2 reveal">
-        <!-- Combo VIP Full S/ 110 -->
-        <article class="card-lift relative overflow-hidden rounded-3xl border-2 border-gold bg-emeraldDeep p-6 sm:p-8 text-ivory shadow-xl">
-          <div class="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full bg-gold/20 blur-2xl"></div>
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="inline-flex items-center gap-1.5 rounded-full gold-gradient px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emeraldDeep">
-              ★ Más Vendido · Ahorras S/ 30
-            </span>
-            <span class="text-xs font-medium text-goldLight/90">Experiencia completa</span>
-          </div>
-
-          <div class="mt-5 flex items-baseline justify-between gap-4 border-b border-white/10 pb-5">
-            <div>
-              <h3 class="font-serif text-3xl sm:text-4xl font-bold text-white">Combo VIP Full</h3>
-              <p class="mt-1 text-sm text-ivory/80">Web Interactiva + Video MP4 3D + Música Personalizada</p>
-            </div>
-            <div class="text-right shrink-0">
-              <span class="block text-xs text-ivory/50 line-through">Valor S/ 140</span>
-              <span class="font-serif text-5xl font-bold gold-text">S/ 110</span>
-            </div>
-          </div>
-
-          <ul class="mt-5 space-y-2.5 text-sm text-ivory/90">
-            <li class="flex items-start gap-2.5"><span class="text-goldLight font-bold">✓</span><span><strong>Invitación Web Interactiva completa</strong> (QR de Yape/Plin, QR grupo de fotos WhatsApp, GPS, RSVP, galería y cuenta regresiva).</span></li>
-            <li class="flex items-start gap-2.5"><span class="text-goldLight font-bold">✓</span><span><strong>Video Invitación MP4 en 3D</strong> Full HD vertical listo para compartir en WhatsApp y estados.</span></li>
-            <li class="flex items-start gap-2.5"><span class="text-goldLight font-bold">✓</span><span><strong>Música Personalizada original</strong> creada con sus nombres y su historia, integrada en tu web y video.</span></li>
-          </ul>
-
-          <div class="mt-7">
-            <a
-              href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20quiero%20separar%20el%20Combo%20VIP%20Full%20(Web%20%2B%20Video%20MP4%20%2B%20M%C3%BAsica%20Personalizada)%20de%20S%2F%20110%20%E2%9C%A8"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="wa-btn inline-flex w-full items-center justify-center gap-2.5 rounded-full px-6 py-4 text-sm font-bold text-white shadow-lg shadow-waGreen/30 transition hover:brightness-105"
-            >
-              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-              <span>Quiero el Combo VIP Full · S/ 110</span>
-            </a>
-          </div>
-        </article>
-
-        <!-- Combo Dúo S/ 100 -->
-        <article class="card-lift relative overflow-hidden rounded-3xl border border-gold/40 bg-white p-6 sm:p-8 text-ink shadow-md">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="inline-flex items-center gap-1.5 rounded-full bg-sand px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emeraldDeep border border-gold/35">
-              ✦ Ahorras S/ 20
-            </span>
-            <span class="text-xs font-medium text-inkSoft">Web + Video con la misma estética</span>
-          </div>
-
-          <div class="mt-5 flex items-baseline justify-between gap-4 border-b border-gold/15 pb-5">
-            <div>
-              <h3 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep">Combo Dúo</h3>
-              <p class="mt-1 text-sm text-inkSoft">Video Invitación MP4 3D + Invitación Web Interactiva</p>
-            </div>
-            <div class="text-right shrink-0">
-              <span class="block text-xs text-inkSoft/60 line-through">Valor S/ 120</span>
-              <span class="font-serif text-5xl font-bold text-emeraldDeep">S/ 100</span>
-            </div>
-          </div>
-
-          <ul class="mt-5 space-y-2.5 text-sm text-inkSoft">
-            <li class="flex items-start gap-2.5"><span class="text-gold font-bold">✓</span><span><strong>Invitación Web Interactiva</strong> con todos los módulos (QR de Yape, QR fotos WhatsApp, GPS y confirmación RSVP).</span></li>
-            <li class="flex items-start gap-2.5"><span class="text-gold font-bold">✓</span><span><strong>Video Invitación MP4 en 3D</strong> en Full HD ideal para familiares mayores o para publicar en historias.</span></li>
-            <li class="flex items-start gap-2.5"><span class="text-gold font-bold">✓</span><span>Por solo <strong>S/ 10 adicionales</strong> lo subes a Combo VIP con canción personalizada original.</span></li>
-          </ul>
-
-          <div class="mt-7">
-            <a
-              href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20quiero%20pedir%20el%20Combo%20D%C3%BAo%20(Video%20MP4%20%2B%20Invitaci%C3%B3n%20Web%20Interactiva)%20de%20S%2F%20100%20%E2%9C%A8"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="wa-btn inline-flex w-full items-center justify-center gap-2.5 rounded-full px-6 py-4 text-sm font-bold text-white shadow-md shadow-waGreen/25 transition hover:brightness-105"
-            >
-              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-              <span>Pedir Combo Dúo · S/ 100</span>
-            </a>
-          </div>
-        </article>
-      </div>
-
-      <!-- Individual Services Row -->
-      <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-3 reveal">
-        <!-- Invitación Web Interactiva S/ 70 -->
-        <article class="card-lift flex flex-col justify-between rounded-3xl border border-gold/25 bg-white p-6">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="rounded-full bg-emeraldDeep/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-emeraldDeep">Enlace Interactivo</span>
-              <span class="font-serif text-3xl font-bold text-emeraldDeep">S/ 70</span>
-            </div>
-            <h3 class="mt-4 font-serif text-2xl font-bold text-emeraldDeep">Invitación Web Interactiva</h3>
-            <p class="mt-1.5 text-sm text-inkSoft">Tu propia web elegante con todas las funciones interactivas incluidas.</p>
-            <ul class="mt-4 space-y-2 text-xs sm:text-sm text-inkSoft">
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> Sobre animado 3D, fotos y música</li>
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> QR de Yape/Plin y QR grupo de fotos</li>
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> GPS Google Maps y confirmación RSVP</li>
-            </ul>
-          </div>
-          <a
-            href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20quiero%20pedir%20una%20Invitaci%C3%B3n%20Web%20Interactiva%20de%20S%2F%2070%20%E2%9C%A8"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-waGreen bg-waLight/50 px-4 py-2.5 text-sm font-bold text-waDeep transition hover:bg-waGreen hover:text-white"
-          >
-            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-            <span>Pedir Web · S/ 70</span>
-          </a>
-        </article>
-
-        <!-- Video Invitación MP4 S/ 50 -->
-        <article class="card-lift flex flex-col justify-between rounded-3xl border border-gold/25 bg-white p-6">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="rounded-full bg-emeraldDeep/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-emeraldDeep">Solo Video MP4</span>
-              <span class="font-serif text-3xl font-bold text-emeraldDeep">S/ 50</span>
-            </div>
-            <h3 class="mt-4 font-serif text-2xl font-bold text-emeraldDeep">Video Invitación MP4</h3>
-            <p class="mt-1.5 text-sm text-inkSoft">Video vertical premium con animaciones 3D. <strong class="text-emeraldDeep">Muestras al privado por WhatsApp.</strong></p>
-            <ul class="mt-4 space-y-2 text-xs sm:text-sm text-inkSoft">
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> Calidad Full HD (1080×1920) para celular</li>
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> Tus fotos reales, textos claros y canción</li>
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> Listo para WhatsApp, TikTok y Reels</li>
-            </ul>
-          </div>
-          <a
-            href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20quiero%20ver%20muestras%20y%20pedir%20un%20Video%20Invitaci%C3%B3n%20MP4%20de%20S%2F%2050%20%F0%9F%8E%AC"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-waGreen bg-waLight/50 px-4 py-2.5 text-sm font-bold text-waDeep transition hover:bg-waGreen hover:text-white"
-          >
-            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-            <span>Pedir Video MP4 · S/ 50</span>
-          </a>
-        </article>
-
-        <!-- Música Personalizada S/ 20 -->
-        <article class="card-lift flex flex-col justify-between rounded-3xl border border-gold/35 bg-ivory/70 p-6">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="rounded-full bg-gold/20 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-gold">Servicio Extra</span>
-              <span class="font-serif text-3xl font-bold text-emeraldDeep">S/ 20</span>
-            </div>
-            <h3 class="mt-4 font-serif text-2xl font-bold text-emeraldDeep">Música Personalizada</h3>
-            <p class="mt-1.5 text-sm text-inkSoft">Una canción original compuesta especialmente con sus nombres y su historia.</p>
-            <ul class="mt-4 space-y-2 text-xs sm:text-sm text-inkSoft">
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> Letra 100% dedicada a tu celebración</li>
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> En el ritmo que elijas (balada, pop, etc.)</li>
-              <li class="flex items-center gap-2"><span class="text-gold">•</span> Audio HD listo para web, video o baile</li>
-            </ul>
-          </div>
-          <a
-            href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20quiero%20pedir%20el%20servicio%20extra%20de%20M%C3%BAsica%20Personalizada%20de%20S%2F%2020%20%F0%9F%8E%B5"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-waGreen bg-white px-4 py-2.5 text-sm font-bold text-waDeep transition hover:bg-waGreen hover:text-white"
-          >
-            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-            <span>Pedir Música · S/ 20</span>
-          </a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Smart Package Builder -->
-  <section id="arma-tu-pedido" class="border-y border-gold/20 bg-sand/70 py-14">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 reveal">
-      <div class="rounded-3xl border border-gold/35 bg-white p-6 sm:p-8 shadow-sm">
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-gold/15 pb-5">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold">Cotizador Instantáneo</span>
-            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-emeraldDeep">Arma tu paquete y activa tu descuento combo</h2>
-          </div>
-          <span id="builderBadge" class="inline-flex self-start sm:self-center items-center rounded-full bg-emeraldDeep px-3.5 py-1 text-xs font-semibold text-goldLight">
-            Combo VIP · Ahorras S/ 30
-          </span>
-        </div>
-
-        <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-12">
-          <div class="md:col-span-7 space-y-3">
-            <label class="flex cursor-pointer items-center justify-between rounded-2xl border border-gold/25 bg-ivory/70 p-4 transition hover:border-gold">
-              <div class="flex items-center gap-3">
-                <input type="checkbox" id="chkWeb" checked class="h-5 w-5 accent-emeraldDeep rounded" />
-                <div>
-                  <span class="block text-sm font-semibold text-emeraldDeep">Invitación Web Interactiva</span>
-                  <span class="block text-xs text-inkSoft">QR Yape, QR fotos WhatsApp, GPS, RSVP y música</span>
-                </div>
-              </div>
-              <span id="priceWebLabel" class="font-serif text-xl font-bold text-emeraldDeep">S/ 70</span>
-            </label>
-
-            <label class="flex cursor-pointer items-center justify-between rounded-2xl border border-gold/25 bg-ivory/70 p-4 transition hover:border-gold">
-              <div class="flex items-center gap-3">
-                <input type="checkbox" id="chkVideo" checked class="h-5 w-5 accent-emeraldDeep rounded" />
-                <div>
-                  <span class="block text-sm font-semibold text-emeraldDeep">Video Invitación MP4 (3D)</span>
-                  <span class="block text-xs text-inkSoft">Animación 3D Full HD vertical (muestras al privado)</span>
-                </div>
-              </div>
-              <span id="priceVideoLabel" class="font-serif text-xl font-bold text-emeraldDeep">S/ 50</span>
-            </label>
-
-            <label class="flex cursor-pointer items-center justify-between rounded-2xl border border-gold/25 bg-ivory/70 p-4 transition hover:border-gold">
-              <div class="flex items-center gap-3">
-                <input type="checkbox" id="chkMusic" checked class="h-5 w-5 accent-emeraldDeep rounded" />
-                <div>
-                  <span class="block text-sm font-semibold text-emeraldDeep">Música Personalizada (Servicio Extra)</span>
-                  <span class="block text-xs text-inkSoft">Canción original con sus nombres y su historia</span>
-                </div>
-              </div>
-              <span id="priceMusicLabel" class="font-serif text-xl font-bold text-emeraldDeep">S/ 20</span>
-            </label>
-
-            <div class="pt-1">
-              <label for="eventTypeSelect" class="block text-xs font-semibold uppercase tracking-wider text-inkSoft mb-1.5">Tipo de evento (hacemos TODOS)</label>
-              <select id="eventTypeSelect" class="w-full rounded-xl border border-gold/30 bg-ivory px-3.5 py-2.5 text-sm font-medium text-emeraldDeep focus:border-gold focus:outline-none">
-                <option value="Boda">Boda (Civil o Religiosa)</option>
-                <option value="XV años">XV años</option>
-                <option value="Bautizo">Bautizo / Cortapelo</option>
-                <option value="Cumpleaños">Cumpleaños (Infantil o Adulto)</option>
-                <option value="Graduación o Promoción" data-promo="true">★ Graduación / Promoción (Aplica Promo 1.er Modelo)</option>
-                <option value="Misa de Honras / Aniversario de Fallecimiento" data-promo="true">★ Misa de Honras / Cabo de Año (Aplica Promo 1.er Modelo)</option>
-                <option value="Baby Shower o Revelación de Género" data-promo="true">★ Baby Shower / Revelación de Género (Aplica Promo 1.er Modelo)</option>
-                <option value="Primera Comunión o Confirmación" data-promo="true">★ Primera Comunión / Confirmación (Aplica Promo 1.er Modelo)</option>
-                <option value="Aniversario de Bodas" data-promo="true">★ Aniversario de Bodas (Plata, Oro, etc.) (Aplica Promo 1.er Modelo)</option>
-                <option value="Pedida de Mano o Compromiso" data-promo="true">★ Pedida de Mano / Compromiso (Aplica Promo 1.er Modelo)</option>
-                <option value="Evento Corporativo o Inauguración" data-promo="true">★ Evento Corporativo / Inauguración (Aplica Promo 1.er Modelo)</option>
-                <option value="Fiesta Patronal o Homenaje" data-promo="true">★ Fiesta Patronal / Homenaje (Aplica Promo 1.er Modelo)</option>
-                <option value="Otro evento sin modelo en catálogo" data-promo="true">★ Otro evento personalizado (Aplica Promo 1.er Modelo)</option>
-              </select>
-            </div>
-
-            <label class="flex cursor-pointer items-start gap-3 rounded-2xl border-2 border-waGreen/50 bg-waLight/45 p-3.5 transition hover:border-waGreen">
-              <input type="checkbox" id="chkFirstModel" class="mt-0.5 h-5 w-5 accent-waDeep rounded shrink-0" />
-              <div class="text-xs leading-relaxed">
-                <span class="block font-bold text-waDeep">★ Activar Promo «Sé nuestro Primer Modelo»</span>
-                <span class="text-inkSoft">Solo si tu evento aún no tiene ejemplo en catálogo: <strong>Web S/ 50 · Video S/ 40 · Música S/ 10 · Los 3 a S/ 80</strong>.</span>
-              </div>
-            </label>
-          </div>
-
-          <div class="md:col-span-5 flex flex-col justify-between rounded-2xl bg-emeraldDeep p-6 text-ivory">
-            <div>
-              <span class="text-xs font-semibold uppercase tracking-widest text-goldLight">Resumen de tu pedido</span>
-              <p id="builderPlanName" class="mt-2 font-serif text-2xl font-bold text-white">Combo VIP Full</p>
-              <p id="builderItemsText" class="mt-1 text-xs leading-relaxed text-ivory/75">Invitación Web + Video MP4 3D + Música Personalizada</p>
-
-              <div class="mt-5 flex items-baseline gap-2.5">
-                <span id="builderTotal" class="font-serif text-5xl font-bold gold-text">S/ 110</span>
-                <span id="builderRegular" class="text-sm text-ivory/50 line-through">S/ 140</span>
-              </div>
-              <p id="builderSavings" class="mt-1.5 text-xs font-semibold text-goldLight">¡Descuento Combo VIP aplicado! Ahorras S/ 30.</p>
-            </div>
-
-            <a
-              id="builderWhatsappBtn"
-              href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20quiero%20pedir%20el%20Combo%20VIP%20Full%20(S%2F%20110)%20para%20mi%20Boda%20%E2%9C%A8"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="wa-btn mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-full px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-waGreen/30 transition hover:brightness-105"
-            >
-              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-              <span>Enviar pedido por WhatsApp</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Live Portfolio Section (17 UNIQUE Editorial Photos!) -->
-  <section id="catalogo" class="py-16 sm:py-20">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between reveal">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">Portafolio Real · 17 Diseños Únicos</span>
-          <h2 class="mt-1.5 font-serif text-3xl font-bold text-emeraldDeep sm:text-5xl">Prueba nuestros 17 diseños en vivo</h2>
-          <p class="mt-2 text-sm text-inkSoft">Cada proyecto tiene su propia estética y se personaliza al 100%. Toca <strong>Probar en vivo</strong> en cualquiera para navegar la invitación real.</p>
-        </div>
-        <span id="projectCounter" class="inline-flex self-start sm:self-end rounded-full border border-gold/35 bg-white px-4 py-1.5 text-xs font-bold text-emeraldDeep shadow-sm">
-          17 invitaciones disponibles
-        </span>
-      </div>
-
-      <!-- Notice: Video Samples Requested Privately -->
-      <div class="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-gold/40 bg-emeraldDeep px-5 py-4 text-ivory shadow-md reveal">
-        <div class="flex items-center gap-3.5 text-xs sm:text-sm">
-          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full gold-gradient text-emeraldDeep">
-            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-          </span>
-          <span><strong class="text-goldLight">¿Quieres ver muestras de Videos Invitación MP4 en 3D?</strong> Los videos se envían <strong>al privado por WhatsApp</strong> para que los veas en máxima calidad Full HD.</span>
-        </div>
-        <a
-          href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20quisiera%20ver%20ejemplos%20de%20Videos%20Invitaci%C3%B3n%20MP4%20en%203D%20por%20favor%20%F0%9F%8E%AC"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="wa-btn shrink-0 inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-xs sm:text-sm font-bold text-white shadow-md shadow-waGreen/25 transition hover:brightness-105"
-        >
-          <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-          <span>Pedir videos al privado</span>
-        </a>
-      </div>
-
-      <!-- Category Filter Tabs -->
-      <div id="filterBar" class="mt-7 flex items-center gap-2 overflow-x-auto pb-2 no-scrollbar"></div>
-
-      <!-- Projects Grid -->
-      <div id="projectsGrid" class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
-    </div>
-  </section>
-
-
-  <!-- ALL EVENTS + PROMO PRIMER MODELO -->
-  <section id="primer-modelo" class="border-t border-gold/25 bg-sand/70 py-16 sm:py-20">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="overflow-hidden rounded-3xl border-2 border-gold bg-emeraldDeep p-6 sm:p-10 text-ivory shadow-xl reveal">
-        <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+    <!-- HERO EDITORIAL DE LUJO -->
+    <section class="emerald-hero-bg relative overflow-hidden text-ivory">
+      <div class="mx-auto max-w-7xl px-4 pb-16 pt-12 sm:px-6 lg:pb-24 lg:pt-20">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
           <div class="lg:col-span-7">
-            <span class="inline-flex items-center gap-2 rounded-full bg-waGreen/20 border border-waGreen/50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-waLight">
-              ★ Promoción Exclusiva · Todo Tipo de Eventos
-            </span>
-            <h2 class="mt-3 font-serif text-3xl sm:text-5xl font-bold leading-tight text-white">
-              ¿No ves tu evento en el catálogo? <span class="gold-text">¡Sé nuestro Primer Modelo!</span>
-            </h2>
-            <p class="mt-3 text-sm sm:text-base leading-relaxed text-ivory/85">
-              Diseñamos invitaciones 100% personalizadas para <strong>cualquier celebración o ceremonia</strong>: graduaciones, misas de honras y aniversarios de fallecimiento, baby shower, primera comunión, bodas de plata/oro, inauguraciones y más. Si te atreves a estrenar una categoría nueva como nuestro primer modelo de muestra, te llevas <strong>precios promocionales únicos</strong>.
+            <div class="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-white/5 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.22em] text-goldLight backdrop-blur-sm">
+              <span>✦ Catálogo Digital 2026</span>
+              <span class="opacity-40">•</span>
+              <span>Perú y Extranjero</span>
+            </div>
+
+            <h1 class="mt-6 font-serif text-4xl font-bold leading-[1.06] tracking-tight text-white sm:text-6xl lg:text-[64px]">
+              Invitaciones digitales que <span class="gold-text italic">emocionan</span> antes de que empiece tu evento.
+            </h1>
+
+            <p class="mt-5 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+              Olvídate de las tarjetas que terminan olvidadas. Sorprende a tus invitados con una <strong class="text-white">Invitación Web Interactiva</strong> con sobre animado, QR de Yape/Plin, álbum grupal de WhatsApp, GPS y confirmación directa a tu celular, además de <strong class="text-white">Videos MP4 en 3D</strong> y <strong class="text-white">Música Personalizada</strong>.
             </p>
+
+            <!-- Audio Guía Oficial en el Hero -->
+            <div class="mt-7 max-w-xl" data-audio-guide="inicio" data-variant="dark"></div>
+
+            <!-- CTAs Principales -->
+            <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <a href="catalogo.html" class="inline-flex items-center justify-center gap-2 rounded-full gold-gradient px-7 py-3.5 text-sm font-extrabold text-emeraldDeep shadow-xl transition hover:scale-[1.02]">
+                <span>Explorar 17 Diseños en Vivo</span>
+                <span>→</span>
+              </a>
+              <a href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20mi%20invitaci%C3%B3n%20%E2%9C%A8" target="_blank" rel="noopener" class="btn-wa inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold">
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
+                <span>Pide tu modelo aquí</span>
+              </a>
+            </div>
+
+            <!-- Barra de Precios Rápidos -->
+            <div class="mt-8 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+              <div class="rounded-2xl border border-gold/25 bg-white/5 p-3 text-center">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-goldLight">Web Interactiva</span>
+                <span class="mt-0.5 block font-serif text-2xl font-bold text-white">S/ 70</span>
+              </div>
+              <div class="rounded-2xl border border-gold/25 bg-white/5 p-3 text-center">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-goldLight">Video MP4 3D</span>
+                <span class="mt-0.5 block font-serif text-2xl font-bold text-white">S/ 50</span>
+              </div>
+              <div class="rounded-2xl border border-gold/25 bg-white/5 p-3 text-center">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-goldLight">Música Extra</span>
+                <span class="mt-0.5 block font-serif text-2xl font-bold text-white">S/ 20</span>
+              </div>
+              <a href="precios.html" class="rounded-2xl border border-gold bg-gold/20 p-3 text-center transition hover:bg-gold/30">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-goldLight">Combo VIP Full</span>
+                <span class="mt-0.5 block font-serif text-2xl font-bold text-white">S/ 110</span>
+              </a>
+            </div>
           </div>
 
-          <div class="lg:col-span-5 rounded-2xl border border-gold/40 bg-emeraldMid/80 p-5 sm:p-6">
-            <div class="flex items-center justify-between border-b border-gold/25 pb-3">
-              <span class="text-xs font-bold uppercase tracking-widest text-goldLight">Tarifas Promo 1.er Modelo</span>
-              <span class="rounded-full bg-waGreen px-2.5 py-0.5 text-[10px] font-bold uppercase text-white">Cupo 1 por evento</span>
-            </div>
-            <div class="mt-4 grid grid-cols-3 gap-2.5 text-center">
-              <div class="rounded-xl border border-gold/25 bg-emeraldDeep/70 p-2.5">
-                <span class="block text-[10px] uppercase tracking-wider text-ivory/70">Web</span>
-                <span class="block text-[11px] text-ivory/45 line-through">S/ 70</span>
-                <span class="font-serif text-2xl font-bold text-white">S/ 50</span>
-              </div>
-              <div class="rounded-xl border border-gold/25 bg-emeraldDeep/70 p-2.5">
-                <span class="block text-[10px] uppercase tracking-wider text-ivory/70">Video MP4</span>
-                <span class="block text-[11px] text-ivory/45 line-through">S/ 50</span>
-                <span class="font-serif text-2xl font-bold text-white">S/ 40</span>
-              </div>
-              <div class="rounded-xl border border-gold/25 bg-emeraldDeep/70 p-2.5">
-                <span class="block text-[10px] uppercase tracking-wider text-ivory/70">Música</span>
-                <span class="block text-[11px] text-ivory/45 line-through">S/ 20</span>
-                <span class="font-serif text-2xl font-bold text-white">S/ 10</span>
-              </div>
-            </div>
-            <div class="mt-3 flex items-center justify-between rounded-xl border-2 border-gold bg-emeraldDeep px-4 py-3">
-              <div>
-                <span class="block text-[10px] font-bold uppercase tracking-widest text-goldLight">★ Pack Completo (Los 3)</span>
-                <span class="text-xs text-ivory/80">Web + Video MP4 3D + Música</span>
-              </div>
-              <div class="text-right">
-                <span class="block text-xs text-ivory/45 line-through">S/ 110</span>
-                <span class="font-serif text-3xl font-bold gold-text">S/ 80</span>
+          <!-- Columna Visual Derecha: Showcase Editorial -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md">
+              <div class="rounded-[34px] border border-gold/35 bg-white/5 p-4 backdrop-blur-md shadow-2xl">
+                <div class="relative overflow-hidden rounded-[26px]">
+                  <img src="assets/card_boda_olivo.webp" alt="Invitación Digital CyP" class="aspect-[4/5] w-full object-cover" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep via-emeraldDeep/20 to-transparent"></div>
+                  <div class="absolute left-4 top-4 flex items-center gap-2 rounded-full bg-emeraldDeep/85 px-3 py-1.5 backdrop-blur-md border border-gold/40">
+                    <img src="assets/logo_cyp.webp" alt="CyP" class="h-6 w-6 rounded-full object-cover" />
+                    <span class="text-[11px] font-bold text-goldLight">CyP Invitaciones</span>
+                  </div>
+                  <div class="absolute bottom-4 left-4 right-4 rounded-2xl border border-gold/35 bg-emeraldDeep/90 p-4 backdrop-blur-md">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-goldLight">Todo Incluido en tu Web</span>
+                    <p class="mt-1 font-serif text-xl font-bold text-white">QR Yape/Plin · Álbum WhatsApp · GPS · RSVP</p>
+                    <div class="mt-3 flex items-center justify-between">
+                      <span class="text-xs text-ivory/75">Envíos ilimitados</span>
+                      <a href="funciones.html" class="rounded-full bg-gold px-3.5 py-1 text-[11px] font-extrabold text-emeraldDeep">Probar Demo →</a>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
-            <a
-              href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20me%20atrevo%20a%20ser%20su%20PRIMER%20MODELO%20con%20la%20promoci%C3%B3n%20exclusiva%20(Web%20S%2F%2050%2C%20Video%20S%2F%2040%2C%20M%C3%BAsica%20S%2F%2010%20o%20los%203%20a%20S%2F%2080)%20%E2%9C%A8"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="wa-btn mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-waGreen/30 transition hover:brightness-105"
-            >
-              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-              <span>Quiero ser Primer Modelo · Desde S/ 50</span>
-            </a>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Grid of All Additional Event Types -->
-      <div class="mt-10 reveal">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+    <!-- BARRA DE CONFIANZA -->
+    <section class="border-b border-gold/20 bg-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 py-7 sm:px-6 lg:grid-cols-4">
+        <div class="flex items-center gap-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sand font-serif text-xl font-bold text-emeraldDeep">17</span>
           <div>
-            <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">Catálogo Abierto · Diseños Desde Cero</span>
-            <h3 class="mt-1 font-serif text-2xl sm:text-4xl font-bold text-emeraldDeep">Elige tu evento y estrena tu modelo con descuento</h3>
+            <p class="text-xs font-extrabold text-emeraldDeep">Diseños en Vivo</p>
+            <p class="text-[11px] text-inkSoft">Pruébalos en tu celular hoy</p>
           </div>
-          <span class="text-xs font-semibold text-waDeep">Web S/ 50 · Video S/ 40 · Música S/ 10 · Todo S/ 80</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sand text-lg">⚡</span>
+          <div>
+            <p class="text-xs font-extrabold text-emeraldDeep">Entrega 24–48 h</p>
+            <p class="text-[11px] text-inkSoft">Con correcciones incluidas</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sand text-lg">♾️</span>
+          <div>
+            <p class="text-xs font-extrabold text-emeraldDeep">Envíos Ilimitados</p>
+            <p class="text-[11px] text-inkSoft">Un pago único para todos</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sand text-lg">🛡️</span>
+          <div>
+            <p class="text-xs font-extrabold text-emeraldDeep">Pago Seguro 50/50</p>
+            <p class="text-[11px] text-inkSoft">Yape y Plin al aprobar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISEÑOS DESTACADOS -->
+    <section class="py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="reveal flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.24em] text-gold">Colección Destacada</span>
+            <h2 class="mt-2 font-serif text-4xl font-bold text-emeraldDeep sm:text-5xl">Prueba nuestros diseños favoritos</h2>
+          </div>
+          <a href="catalogo.html" class="inline-flex items-center gap-2 rounded-full border border-emeraldDeep bg-emeraldDeep px-6 py-3 text-xs font-bold text-goldLight transition hover:bg-emeraldMid">
+            <span>Ver los 17 modelos completos</span>
+            <span>→</span>
+          </a>
         </div>
 
-        <div id="customEventsGrid" class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+        <div id="featured-grid" class="reveal mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
 
-        <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-gold/35 bg-white px-6 py-4 shadow-sm">
-          <div class="text-center sm:text-left">
-            <p class="font-serif text-xl font-bold text-emeraldDeep">¿Tu evento es aún más específico o diferente?</p>
-            <p class="text-xs sm:text-sm text-inkSoft">Lo diseñamos 100% desde cero a tu estilo y también accedes a la <strong>Promo Primer Modelo (los 3 servicios a S/ 80)</strong>.</p>
-          </div>
-          <a
-            href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20tengo%20un%20evento%20especial%20que%20no%20est%C3%A1%20en%20el%20cat%C3%A1logo%20y%20quiero%20la%20Promo%20Primer%20Modelo%20%E2%9C%A8"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="wa-btn shrink-0 inline-flex items-center gap-2 rounded-full px-5 py-3 text-xs sm:text-sm font-bold text-white shadow-md transition hover:brightness-105"
-          >
-            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-            <span>Pedir mi evento personalizado</span>
+    <!-- NAVEGACIÓN VISUAL POR SECCIONES -->
+    <section class="paper-pattern border-y border-gold/20 bg-sand/45 py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="reveal mx-auto max-w-2xl text-center">
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-gold">Explora la Experiencia</span>
+          <h2 class="mt-2 font-serif text-4xl font-bold text-emeraldDeep sm:text-5xl">Todo lo que tu evento necesita, organizado para ti</h2>
+        </div>
+
+        <div class="reveal mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <a href="funciones.html" class="lux-card rounded-3xl p-6 block">
+            <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-emeraldDeep text-xl text-goldLight">📱</span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-emeraldDeep">Demo Interactiva</h3>
+            <p class="mt-2 text-xs leading-relaxed text-inkSoft">Prueba en un celular simulado el QR de Yape/Plin, el QR de fotos WhatsApp, RSVP y GPS.</p>
+            <span class="mt-4 inline-block text-xs font-extrabold text-gold">Abrir simulador →</span>
+          </a>
+          <a href="videos-musica.html" class="lux-card rounded-3xl p-6 block">
+            <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-emeraldDeep text-xl text-goldLight">🎬</span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-emeraldDeep">Videos 3D &amp; Música</h3>
+            <p class="mt-2 text-xs leading-relaxed text-inkSoft">Videos MP4 (muestras al privado) y canciones personalizadas originales desde S/ 20.</p>
+            <span class="mt-4 inline-block text-xs font-extrabold text-gold">Escuchar y ver →</span>
+          </a>
+          <a href="precios.html" class="lux-card rounded-3xl p-6 block">
+            <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-emeraldDeep text-xl text-goldLight">💎</span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-emeraldDeep">Precios y Cotizador</h3>
+            <p class="mt-2 text-xs leading-relaxed text-inkSoft">Combos desde S/ 100 y cotizador inteligente que calcula tu ahorro al instante.</p>
+            <span class="mt-4 inline-block text-xs font-extrabold text-gold">Cotizar ahora →</span>
+          </a>
+          <a href="primer-modelo.html" class="lux-card rounded-3xl border-gold/60 bg-emeraldDeep p-6 text-ivory block">
+            <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl gold-gradient text-xl text-emeraldDeep">★</span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-white">Promo 1.er Modelo</h3>
+            <p class="mt-2 text-xs leading-relaxed text-ivory/80">¿Graduación, misa de honras, baby shower o comunión? Llévate los 3 servicios por solo S/ 80.</p>
+            <span class="mt-4 inline-block text-xs font-extrabold text-goldLight">Ver oferta exclusiva →</span>
           </a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 3 Simple Steps -->
-  <section class="border-t border-gold/15 bg-emeraldDeep py-16 text-ivory">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="text-center max-w-2xl mx-auto reveal">
-        <span class="text-xs font-bold uppercase tracking-[0.22em] text-goldLight">Proceso Rápido · Cero Complicaciones</span>
-        <h2 class="mt-2 font-serif text-3xl sm:text-5xl font-bold text-white">¿Cómo obtienes tu invitación en 3 pasos?</h2>
-      </div>
-      <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3 reveal">
-        <div class="rounded-3xl border border-gold/25 bg-emeraldMid/55 p-6">
-          <span class="inline-flex h-10 w-10 items-center justify-center rounded-full gold-gradient font-serif text-xl font-bold text-emeraldDeep">1</span>
-          <h3 class="mt-4 font-serif text-2xl font-bold text-white">Elige tu estilo y formato</h3>
-          <p class="mt-2 text-sm text-ivory/80">Escoge el diseño que más te enamore y elige Web Interactiva (S/ 70), Video MP4 (S/ 50), Música Extra (S/ 20) o ahorra en Combo.</p>
+    <!-- CÓMO TRABAJAMOS EN 3 PASOS -->
+    <section class="py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="reveal mx-auto max-w-2xl text-center">
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-gold">Proceso Simple</span>
+          <h2 class="mt-2 font-serif text-4xl font-bold text-emeraldDeep sm:text-5xl">Tu invitación lista en 3 pasos</h2>
         </div>
-        <div class="rounded-3xl border border-gold/25 bg-emeraldMid/55 p-6">
-          <span class="inline-flex h-10 w-10 items-center justify-center rounded-full gold-gradient font-serif text-xl font-bold text-emeraldDeep">2</span>
-          <h3 class="mt-4 font-serif text-2xl font-bold text-white">Envíanos tus datos y fotos</h3>
-          <p class="mt-2 text-sm text-ivory/80">Por WhatsApp nos pasas tus fotos, fecha, ubicación de Google Maps, tu QR de Yape/Plin (opcional) y tu grupo de fotos del evento.</p>
+
+        <div class="reveal mt-10 grid gap-6 md:grid-cols-3">
+          <div class="rounded-3xl border border-gold/25 bg-white p-7">
+            <span class="font-serif text-5xl font-bold text-gold/50">01</span>
+            <h3 class="mt-2 font-serif text-2xl font-bold text-emeraldDeep">Elige tu estilo o combo</h3>
+            <p class="mt-2 text-sm text-inkSoft">Escríbenos por WhatsApp, indícanos tu tipo de evento y separa tu fecha con el 50% por Yape o Plin.</p>
+          </div>
+          <div class="rounded-3xl border border-gold/25 bg-white p-7">
+            <span class="font-serif text-5xl font-bold text-gold/50">02</span>
+            <h3 class="mt-2 font-serif text-2xl font-bold text-emeraldDeep">Envíanos tus datos y fotos</h3>
+            <p class="mt-2 text-sm text-inkSoft">Te pasamos una ficha rápida por WhatsApp con nombres, fecha, Google Maps, fotos y tus códigos QR.</p>
+          </div>
+          <div class="rounded-3xl border border-gold/25 bg-white p-7">
+            <span class="font-serif text-5xl font-bold text-gold/50">03</span>
+            <h3 class="mt-2 font-serif text-2xl font-bold text-emeraldDeep">Aprueba y comparte sin límites</h3>
+            <p class="mt-2 text-sm text-inkSoft">En 24 a 48 h recibes tu vista previa, afinamos cada detalle y al aprobar cancelas el saldo para enviarla a todos.</p>
+          </div>
         </div>
-        <div class="rounded-3xl border border-gold/25 bg-emeraldMid/55 p-6">
-          <span class="inline-flex h-10 w-10 items-center justify-center rounded-full gold-gradient font-serif text-xl font-bold text-emeraldDeep">3</span>
-          <h3 class="mt-4 font-serif text-2xl font-bold text-white">Revisa, aprueba y comparte</h3>
-          <p class="mt-2 text-sm text-ivory/80">Te enviamos la muestra para tu visto bueno, pagas fácil por Yape o Plin y compartes tu invitación ilimitadamente con todos.</p>
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FAQ Section -->
-  <section id="preguntas" class="py-16 sm:py-20">
-    <div class="mx-auto max-w-3xl px-4 sm:px-6 reveal">
-      <div class="text-center">
-        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">Resolvemos tus dudas</span>
-        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep">Preguntas frecuentes</h2>
-      </div>
+  </main>
 
-      <div class="mt-8 space-y-3">
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5" open>
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Cuáles son los precios y combos disponibles?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            La <strong>Invitación Web Interactiva</strong> cuesta <strong>S/ 70</strong>, el <strong>Video Invitación MP4 3D</strong> cuesta <strong>S/ 50</strong> y el servicio extra de <strong>Música Personalizada</strong> cuesta <strong>S/ 20</strong>. Con el <strong>Combo Dúo</strong> (Web + Video MP4) pagas <strong>S/ 100</strong> y con el <strong>Combo VIP Full</strong> (Web + Video MP4 + Música) pagas <strong>S/ 110</strong> (ahorras S/ 30). Las muestras de videos MP4 se envían al privado por WhatsApp.
-          </p>
-        </details>
+  <div id="site-footer"></div>
 
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Pueden agregar QR de Yape y QR de grupo de fotos en la invitación?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            ¡Sí, viene incluido en la Invitación Web Interactiva! Colocamos tu <strong>mesa de regalos con QR de Yape/Plin descargable</strong> y un <strong>QR o enlace directo a tu grupo de WhatsApp</strong> para que tus invitados suban todas las fotos y videos que graben en tu evento.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Cómo funciona la Música Personalizada de S/ 20?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Componemos una canción original dedicada a tu evento con sus nombres, fecha y momentos especiales en el género que prefieras. Puedes pedirla como servicio extra o incluirla en tu Combo VIP Full.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Tiene límite de invitados o de envíos?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            No tiene límite de envíos. Con un pago único puedes compartir tu enlace y/o video con todos tus familiares y amigos en cualquier ciudad del Perú o del extranjero.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-waGreen/40 bg-waLight/25 p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Cómo funciona la Promo «Sé nuestro Primer Modelo» (S/ 50, S/ 40, S/ 10 o todo a S/ 80)?</span>
-            <span class="faq-chevron ml-3 text-waDeep transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Si necesitas una invitación para un evento que todavía no tiene muestra en vivo en nuestro catálogo (como <strong>graduaciones, misas de honras / aniversario de fallecimiento, baby shower, primera comunión, aniversarios de bodas, pedidas de mano o eventos corporativos</strong>) y te atreves a ser nuestro primer modelo de esa categoría, accedes a precios promocionales exclusivos: <strong>Web S/ 50</strong>, <strong>Video MP4 S/ 40</strong>, <strong>Música Personalizada S/ 10</strong> o el <strong>Pack Completo de los 3 servicios por solo S/ 80</strong>.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Cómo hago mi pedido y qué medios de pago aceptan?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Toca cualquier botón de WhatsApp en esta página y cuéntanos la fecha de tu evento y el diseño o combo elegido. Aceptamos pagos rápidos y seguros por <strong>Yape</strong> y <strong>Plin</strong>.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿En cuánto tiempo entregan mi invitación web o video 3D?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            El tiempo estándar de entrega es de <strong>24 a 48 horas hábiles</strong> una vez que nos envías tus datos y fotos. Si tu evento es muy pronto, escríbenos por WhatsApp y coordinamos una entrega exprés.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Cómo les envío mis fotos, textos y ubicaciones?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Todo es 100% por WhatsApp y súper sencillo. Te pasamos una ficha corta para que completes nombres, fecha, hora, enlaces de Google Maps y tus fotos; nosotros nos encargamos del diseño completo.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Puedo pedir cambios o correcciones antes de la entrega final?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            ¡Sí! Antes de cerrar tu pedido te enviamos una vista previa para que revises textos, fechas, fotos y botones. Incluimos ajustes para que quede exactamente a tu gusto.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Mis invitados necesitan descargar alguna aplicación para verla?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            No necesitan instalar nada. Tu invitación web se abre al instante en cualquier celular (Android o iPhone) con un solo toque desde WhatsApp, sin ocupar espacio en su teléfono.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Cuánto tiempo permanece activa la invitación web en internet?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Tu enlace queda activo durante todo el tiempo previo a tu evento y varios meses después (hasta 6 meses) para que tus invitados puedan revisarlo y entrar al grupo de fotos cuando quieran.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Puedo usar mi canción favorita o pedir una canción personalizada?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            ¡Tú eliges! Podemos colocar tu canción favorita sin costo adicional en tu web o video, o componer una <strong>canción original personalizada</strong> con sus nombres e historia por S/ 20 (o S/ 10 en Promo Primer Modelo).
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Se paga todo al inicio o puedo separar con adelanto?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Para tu total tranquilidad, inicias separando con el <strong>50% de adelanto</strong> por Yape o Plin y cancelas el <strong>50% restante</strong> cuando veas tu invitación lista y aprobada.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Atienden pedidos para provincias de todo el Perú y el extranjero?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Sí, trabajamos 100% online para <strong>Lima, todas las regiones del Perú y clientes en el extranjero</strong>. Todo se coordina por WhatsApp y recibes tu enlace y video en máxima calidad.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Qué pasa si luego necesito cambiar la hora o dirección del evento?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Si ocurre un cambio de último minuto en la hora o el local, actualizamos tu invitación web directamente en el mismo enlace: todos tus invitados verán la información corregida sin tener que reenviarla.
-          </p>
-        </details>
-
-        <details class="group rounded-2xl border border-gold/25 bg-white p-5">
-          <summary class="flex cursor-pointer items-center justify-between text-sm sm:text-base font-semibold text-emeraldDeep">
-            <span>¿Es seguro poner mi QR de Yape o Plin en la mesa de regalos?</span>
-            <span class="faq-chevron ml-3 text-gold transition-transform">▾</span>
-          </summary>
-          <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-            Totalmente seguro. El código QR de Yape o Plin solo sirve para <strong>recibir transferencias</strong>, nunca permite retiros. Además, es 100% opcional: también podemos mostrar solo un mensaje elegante de lluvia de sobres.
-          </p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Final CTA with Official Logo -->
-  <section class="pb-16 px-4 sm:px-6 reveal">
-    <div class="mx-auto max-w-5xl overflow-hidden rounded-3xl bg-emeraldDeep px-6 py-12 text-center text-ivory shadow-xl sm:px-12 border border-gold/30">
-      <img src="assets/logo_cyp.webp" alt="Logo CyP Invitaciones" class="mx-auto mb-5 h-20 w-20 rounded-full object-cover ring-2 ring-goldLight/85 shadow-lg" />
-      <span class="text-xs font-bold uppercase tracking-[0.22em] text-goldLight">Separa tu fecha hoy mismo</span>
-      <h2 class="mt-2 font-serif text-3xl sm:text-5xl font-bold text-white">Haz que tu evento se sienta inolvidable desde la invitación</h2>
-      <p class="mx-auto mt-3 max-w-xl text-sm sm:text-base text-ivory/80">
-        Escríbenos por WhatsApp, pide nuestras muestras de videos 3D al privado y te asesoramos gratis para elegir el diseño ideal.
-      </p>
-      <div class="mt-7 flex flex-wrap justify-center gap-3">
-        <a
-          href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20tengo%20un%20evento%20pronto%20y%20quiero%20pedir%20mi%20invitaci%C3%B3n%20digital%20%E2%9C%A8"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="wa-btn inline-flex items-center gap-2.5 rounded-full px-8 py-4 text-sm sm:text-base font-bold text-white shadow-xl shadow-waGreen/30 transition hover:brightness-105"
-        >
-          <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-          <span>Cotizar por WhatsApp ahora</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="border-t border-gold/20 bg-ivory py-8 text-center text-xs text-inkSoft">
-    <p class="font-semibold text-emeraldDeep">© 2026 CyP Invitaciones para Eventos · Perú</p>
-    <p class="mt-1">Invitaciones Web Interactivas · Videos 3D MP4 · Música Personalizada · Yape y Plin</p>
-  </footer>
-
-  <!-- Floating Sticky WhatsApp CTA -->
-  <a
-    href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20vi%20su%20cat%C3%A1logo%20y%20quiero%20pedir%20mi%20invitaci%C3%B3n%20%E2%9C%A8"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Pide tu modelo aquí por WhatsApp"
-    class="wa-pulse fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-waGreen px-4 py-3 text-xs sm:text-sm font-bold text-white shadow-2xl ring-2 ring-white/90 transition hover:bg-waHover"
-  >
-    <svg class="h-5 w-5 shrink-0 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/>
-    </svg>
-    <span>Pide tu modelo aquí</span>
-  </a>
-
-  <!-- Live Preview Modal -->
-  <div id="previewModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-emeraldDeep/80 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="relative flex w-full max-w-md flex-col overflow-hidden rounded-3xl border border-gold/40 bg-ivory shadow-2xl">
-      <div class="flex items-center justify-between border-b border-gold/20 bg-white px-5 py-3.5">
-        <div>
-          <span id="modalCategory" class="block text-[10px] font-bold uppercase tracking-widest text-gold">Boda</span>
-          <h3 id="modalTitle" class="font-serif text-xl font-bold text-emeraldDeep">Proyecto</h3>
-        </div>
-        <button id="closeModalBtn" type="button" class="flex h-9 w-9 items-center justify-center rounded-full bg-sand text-emeraldDeep font-bold transition hover:bg-emeraldDeep hover:text-ivory" aria-label="Cerrar vista previa">
-          ✕
-        </button>
-      </div>
-      <div class="relative h-[64vh] max-h-[560px] w-full bg-sand/50">
-        <iframe id="modalFrame" title="Vista previa en vivo" src="about:blank" class="h-full w-full border-0"></iframe>
-      </div>
-      <div class="flex items-center gap-2.5 border-t border-gold/20 bg-white p-4">
-        <a id="modalFullLink" href="https://boda-alex-y-diana.netlify.app/" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 items-center justify-center rounded-full border border-emeraldDeep/20 bg-ivory px-4 py-2.5 text-xs sm:text-sm font-semibold text-emeraldDeep transition hover:bg-sand">
-          Pantalla completa ↗
-        </a>
-        <a id="modalOrderLink" href="https://wa.me/51969277412" target="_blank" rel="noopener noreferrer" class="wa-btn inline-flex flex-1 items-center justify-center gap-2 rounded-full px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-md transition hover:brightness-105">
-          <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-          <span>Pedir por WhatsApp</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const WA_PHONE = '51969277412';
-
-    const CATEGORIES = [
-      { id: 'all', label: 'Todo' },
-      { id: 'bodas', label: 'Bodas' },
-      { id: 'xv', label: 'XV años' },
-      { id: 'bautizos', label: 'Bautizos' },
-      { id: 'cumpleanos', label: 'Cumpleaños' },
-      { id: 'otros', label: 'Más modelos' },
-      { id: 'graduaciones', label: 'Graduaciones', isPromo: true },
-      { id: 'misas', label: 'Misas y Honras', isPromo: true },
-      { id: 'babyshower', label: 'Baby Shower', isPromo: true },
-      { id: 'comunion', label: '1.ª Comunión', isPromo: true },
-      { id: 'aniversarios', label: 'Aniversarios', isPromo: true },
-      { id: 'corporativos', label: 'Corporativos', isPromo: true }
-    ];
-
-    const CUSTOM_EVENTS = [
-      {
-        id: 'graduaciones',
-        icon: '🎓',
-        title: 'Graduaciones y Promociones',
-        selectValue: 'Graduación o Promoción',
-        desc: 'Inicial, colegio, universidad, titulación y fiestas de promo con fotos, GPS de ceremonia/cena y álbum grupal.',
-        tag: 'Escolar y Universitaria'
-      },
-      {
-        id: 'misas',
-        icon: '🕊️',
-        title: 'Misas de Honras y Cabo de Año',
-        selectValue: 'Misa de Honras / Aniversario de Fallecimiento',
-        desc: 'Diseño sobrio, respetuoso y emotivo para aniversario de fallecimiento o misa de mes con iglesia en Google Maps y mensaje familiar.',
-        tag: 'Sobrio y Respetuoso'
-      },
-      {
-        id: 'babyshower',
-        icon: '🍼',
-        title: 'Baby Shower y Revelación',
-        selectValue: 'Baby Shower o Revelación de Género',
-        desc: 'Estética tierna o moderna con lista de regalos, QR de Yape/Plin, votación de género y confirmación directa a WhatsApp.',
-        tag: 'Dulce Espera'
-      },
-      {
-        id: 'comunion',
-        icon: '✝️',
-        title: 'Primera Comunión y Confirmación',
-        selectValue: 'Primera Comunión o Confirmación',
-        desc: 'Diseño elegante con detalles dorados, ubicación exacta de parroquia y recepción, itinerario y recuerdos en foto.',
-        tag: 'Ceremonia Religiosa'
-      },
-      {
-        id: 'aniversarios',
-        icon: '💍',
-        title: 'Aniversarios de Bodas',
-        selectValue: 'Aniversario de Bodas',
-        desc: 'Bodas de Plata (25 años), Oro (50 años) y renovaciones de votos con línea de tiempo de fotos y canción dedicada.',
-        tag: 'Plata · Oro · Votos'
-      },
-      {
-        id: 'pedida',
-        icon: '💐',
-        title: 'Pedida de Mano y Compromiso',
-        selectValue: 'Pedida de Mano o Compromiso',
-        desc: 'Invitación íntima y elegante para cenas de compromiso, ubicación privada y código de vestimenta.',
-        tag: 'Celebración Íntima'
-      },
-      {
-        id: 'corporativos',
-        icon: '🏢',
-        title: 'Corporativos e Inauguraciones',
-        selectValue: 'Evento Corporativo o Inauguración',
-        desc: 'Lanzamientos de marca, cenas de gala, aniversarios empresariales y conferencias con agenda y registro rápido.',
-        tag: 'Empresas y Marcas'
-      },
-      {
-        id: 'patronales',
-        icon: '🎉',
-        title: 'Fiestas Patronales y Homenajes',
-        selectValue: 'Fiesta Patronal o Homenaje',
-        desc: 'Aniversarios institucionales, homenajes familiares, peñas y celebraciones culturales con programa completo.',
-        tag: 'Cultural y Familiar'
-      }
-    ];
-
-    // 17 PROJECTS -> 17 100% UNIQUE EDITORIAL IMAGES (ZERO REPEATS!)
-    const PROJECTS = [
-      {
-        id: 'boda-alex-diana',
-        title: 'Boda Alex & Diana',
-        category: 'bodas',
-        categoryLabel: 'Boda',
-        tag: 'Destacado',
-        styleNote: 'Verde olivo, dorado editorial, música y movilidad',
-        img: 'assets/card_boda_olivo.webp',
-        url: 'https://boda-alex-y-diana.netlify.app/',
-        featured: true
-      },
-      {
-        id: 'boda-merson-liliana',
-        title: 'Boda Merson & Liliana',
-        category: 'bodas',
-        categoryLabel: 'Boda',
-        tag: 'Destacado',
-        styleNote: 'Ceremonia civil en jardín, itinerario completo y RSVP',
-        img: 'assets/card_boda_jardin.webp',
-        url: 'https://merson-y-liliana.vercel.app/',
-        featured: true
-      },
-      {
-        id: 'boda-sonia-erick',
-        title: 'Boda Sonia & Erick',
-        category: 'bodas',
-        categoryLabel: 'Boda',
-        tag: 'Anime & Floral',
-        styleNote: 'Matrimonio civil en vino y dorado con intro Dragon Ball',
-        img: 'assets/card_boda_vino.webp',
-        url: 'https://sonia-y-erick.vercel.app/',
-        featured: false
-      },
-      {
-        id: 'boda-carlos-lizbeth',
-        title: 'Boda Carlos y Lizbeth',
-        category: 'bodas',
-        categoryLabel: 'Boda',
-        tag: 'Clásico',
-        styleNote: 'Elegancia en iglesia con cuenta regresiva y mapa GPS',
-        img: 'assets/card_boda_iglesia.webp',
-        url: 'https://mi-boda-carlos-y-lizbeth.netlify.app/',
-        featured: true
-      },
-      {
-        id: 'xv-luciana',
-        title: 'XV años de Luciana',
-        category: 'xv',
-        categoryLabel: 'XV años',
-        tag: 'Popular',
-        styleNote: 'Salón de ensueño en rosa y dorado con música',
-        img: 'assets/card_xv_princesa.webp',
-        url: 'https://invitacion-de-valiente-copia.vercel.app/',
-        featured: true
-      },
-      {
-        id: 'xv-camila',
-        title: 'XV años de Camila',
-        category: 'xv',
-        categoryLabel: 'XV años',
-        tag: 'Noche Real',
-        styleNote: 'Estilo azul noche y dorado con confirmación a WhatsApp',
-        img: 'assets/card_xv_azul.webp',
-        url: 'https://15-de-camila.netlify.app/',
-        featured: true
-      },
-      {
-        id: 'xv-arlene',
-        title: 'XV años de Arlene Dafne',
-        category: 'xv',
-        categoryLabel: 'XV años',
-        tag: 'Jardín Lila',
-        styleNote: 'Hortensias lilas, luces cálidas y mapa de recepción',
-        img: 'assets/card_xv_lila.webp',
-        url: 'https://invitacion-de-15-arlene-dafne.netlify.app/',
-        featured: false
-      },
-      {
-        id: 'bautizo-italo',
-        title: 'Bautizo de Italo Gael',
-        category: 'bautizos',
-        categoryLabel: 'Bautizo',
-        tag: 'Celestial',
-        styleNote: 'Tonos celeste pastel y dorado, iglesia y confirmación',
-        img: 'assets/card_bautizo.webp',
-        url: 'https://bautizo-italo-gael.netlify.app/',
-        featured: false
-      },
-      {
-        id: 'cumple-endrick-safari',
-        title: 'Endrick Gael · 2 añitos y Cortapelo',
-        category: 'cumpleanos',
-        categoryLabel: 'Cumpleaños',
-        tag: 'Safari',
-        styleNote: 'Temática infantil de safari y selva en tonos cálidos',
-        img: 'assets/card_cumple_safari.webp',
-        url: 'https://invitacion-endrick-safari.vercel.app/',
-        featured: false
-      },
-      {
-        id: 'cumple-florencio-hulk',
-        title: 'Cumpleaños de Florencio Cupé "Hulk"',
-        category: 'cumpleanos',
-        categoryLabel: 'Cumpleaños',
-        tag: 'Rústico',
-        styleNote: 'Homenaje campestre y gallero en pergamino y lacre dorado',
-        img: 'assets/card_cumple_rustico.webp',
-        url: 'https://invitacion-hulk.vercel.app/',
-        featured: false
-      },
-      {
-        id: 'cumple-ian',
-        title: 'Cumpleaños de Ian',
-        category: 'cumpleanos',
-        categoryLabel: 'Cumpleaños',
-        tag: 'Estrellas',
-        styleNote: 'Infantil alegre en celeste, nubes y estrellas doradas',
-        img: 'assets/card_cumple_nubes.webp',
-        url: 'https://cumple-de-ian.netlify.app/',
-        featured: false
-      },
-      {
-        id: 'cumple-sharun',
-        title: 'Cumpleaños de Sharun',
-        category: 'cumpleanos',
-        categoryLabel: 'Cumpleaños',
-        tag: 'Glam',
-        styleNote: 'Celebración moderna en fucsia, rosa pastel y bengalas',
-        img: 'assets/card_cumple_rosa.webp',
-        url: 'https://cumple-sharun.netlify.app/',
-        featured: false
-      },
-      {
-        id: 'modelo-1',
-        title: 'Invitación Gala Clásica',
-        category: 'otros',
-        categoryLabel: 'Evento especial',
-        tag: 'Gala',
-        styleNote: 'Estilo brindis de lujo ideal para bodas y aniversarios',
-        img: 'assets/card_gala_champan.webp',
-        url: 'https://lovely-lokum-833d6d.netlify.app/',
-        featured: false
-      },
-      {
-        id: 'modelo-2',
-        title: 'Invitación Moderna Dorada',
-        category: 'otros',
-        categoryLabel: 'Evento especial',
-        tag: 'Nocturno',
-        styleNote: 'Mármol negro, detalles dorados y estética sofisticada',
-        img: 'assets/card_moderna_marmol.webp',
-        url: 'https://strong-toffee-d3615a.netlify.app/',
-        featured: false
-      },
-      {
-        id: 'modelo-3',
-        title: 'Invitación Jardín Botánico',
-        category: 'otros',
-        categoryLabel: 'Evento especial',
-        tag: 'Día',
-        styleNote: 'Floral delicado y luminoso para celebraciones al aire libre',
-        img: 'assets/card_floral_jardin.webp',
-        url: 'https://teal-treacle-3fe65c.netlify.app/',
-        featured: false
-      },
-      {
-        id: 'modelo-4',
-        title: 'Invitación Velada Romántica',
-        category: 'otros',
-        categoryLabel: 'Evento especial',
-        tag: 'Atardecer',
-        styleNote: 'Cálida, íntima y emocional con música envolvente',
-        img: 'assets/card_romantica_velas.webp',
-        url: 'https://musical-llama-a79921.netlify.app/',
-        featured: false
-      },
-      {
-        id: 'modelo-5',
-        title: 'Invitación Minimalista',
-        category: 'otros',
-        categoryLabel: 'Evento especial',
-        tag: 'Contemporáneo',
-        styleNote: 'Limpia, arquitectónica y súper rápida de abrir en celular',
-        img: 'assets/card_minimal_orquidea.webp',
-        url: 'https://tarjeta-de-invitacion-0.netlify.app/',
-        featured: false
-      }
-    ];
-
-    // Interactive Feature Simulator Data
-    const FEATURES = [
-      {
-        id: 'yape',
-        badge: 'Mesa de Regalos',
-        title: 'QR de Yape / Plin Descargable',
-        short: 'Tus invitados escanean o copian tu número con 1 toque.',
-        screenHtml: `
-          <div class="text-center">
-            <span class="text-[10px] font-bold uppercase tracking-[0.22em] text-gold">Mesa de Regalos</span>
-            <h4 class="mt-1 font-serif text-2xl font-bold text-emeraldDeep">Nuestro mejor regalo es tu presencia</h4>
-            <p class="mt-1 text-xs text-inkSoft">Si deseas tener un detalle con nosotros:</p>
-            <div class="mx-auto mt-4 flex h-36 w-36 flex-col items-center justify-center rounded-2xl border-2 border-dashed border-gold/60 bg-white p-3 shadow-inner">
-              <svg class="h-24 w-24 text-emeraldDeep" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
-                <path d="M6 6h20v20H6V6zm4 4v12h12V10H10zm4 4h4v4h-4v-4zM38 6h20v20H38V6zm4 4v12h12V10H42zm4 4h4v4h-4v-4zM6 38h20v20H6V38zm4 4v12h12V42H10zm4 4h4v4h-4v-4zM32 32h6v6h-6v-6zm10 0h6v6h-6v-6zm10 6h6v6h-6v-6zM38 44h6v6h-6v-6zm10 6h10v8H48v-8zm-14 2h8v6h-8v-6z"/>
-              </svg>
-              <span class="mt-1 text-[9px] font-bold uppercase tracking-wider text-gold">QR Yape / Plin</span>
-            </div>
-            <div class="mt-4 flex gap-2">
-              <span class="flex-1 rounded-full bg-emeraldDeep py-2 text-[11px] font-semibold text-goldLight">Descargar QR</span>
-              <span class="flex-1 rounded-full border border-emeraldDeep/25 bg-white py-2 text-[11px] font-semibold text-emeraldDeep">Copiar número</span>
-            </div>
-          </div>
-          <p class="mt-4 text-center text-[11px] text-inkSoft">Incluye Yape, Plin, BCP, Interbank o BBVA.</p>
-        `
-      },
-      {
-        id: 'fotos',
-        badge: 'Recuerdos en Vivo',
-        title: 'QR Grupo WhatsApp de Fotos',
-        short: 'Recopila todas las fotos y videos que graben tus invitados.',
-        screenHtml: `
-          <div class="text-center">
-            <span class="text-[10px] font-bold uppercase tracking-[0.22em] text-gold">Álbum Colaborativo</span>
-            <h4 class="mt-1 font-serif text-2xl font-bold text-emeraldDeep">¡Comparte tus fotos y videos!</h4>
-            <p class="mt-1 text-xs text-inkSoft">Escanea o toca el botón para unirte al grupo oficial del evento.</p>
-            <div class="mx-auto mt-4 flex h-32 w-32 flex-col items-center justify-center rounded-2xl bg-waDeep p-3 text-white shadow-md ring-2 ring-waGreen/50">
-              <svg class="h-16 w-16 text-waGreen" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              <span class="mt-1 text-[9px] font-bold uppercase tracking-widest text-waLight">QR Grupo WhatsApp</span>
-            </div>
-            <div class="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-waGreen py-2.5 text-xs font-bold text-white shadow-sm">
-              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-              <span>Unirme al grupo de WhatsApp</span>
-            </div>
-          </div>
-          <p class="mt-4 text-center text-[11px] text-inkSoft">¡No pierdas ni un video de tu gran día!</p>
-        `
-      },
-      {
-        id: 'rsvp',
-        badge: 'Organización',
-        title: 'Confirmación RSVP a WhatsApp',
-        short: 'Nombre, acompañantes y mensaje llegan directo a tu chat.',
-        screenHtml: `
-          <div>
-            <span class="block text-center text-[10px] font-bold uppercase tracking-[0.22em] text-gold">Asistencia</span>
-            <h4 class="mt-1 text-center font-serif text-2xl font-bold text-emeraldDeep">Confirma tu asistencia</h4>
-            <div class="mt-4 space-y-2.5 text-xs">
-              <div class="rounded-xl border border-gold/30 bg-white px-3 py-2 text-inkSoft">Nombre: <strong class="text-emeraldDeep">Familia Rojas</strong></div>
-              <div class="flex gap-2">
-                <span class="flex-1 rounded-xl bg-waDeep py-2 text-center font-semibold text-waLight">✓ Sí asistiré</span>
-                <span class="flex-1 rounded-xl border border-gold/25 bg-white py-2 text-center text-inkSoft">No podré</span>
-              </div>
-              <div class="rounded-xl border border-gold/30 bg-white px-3 py-2 text-inkSoft">Personas: <strong class="text-emeraldDeep">2 adultos</strong></div>
-              <div class="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-waGreen py-2.5 text-center font-bold text-white shadow-sm"><svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg><span>Enviar por WhatsApp</span></div>
-            </div>
-          </div>
-          <p class="mt-4 text-center text-[11px] text-inkSoft">Llega ordenado directamente a tu número.</p>
-        `
-      },
-      {
-        id: 'maps',
-        badge: 'Cero Pérdidas',
-        title: 'Mapa GPS + Google Calendar',
-        short: 'Ruta exacta a la ceremonia y recepción en un solo toque.',
-        screenHtml: `
-          <div class="text-center">
-            <span class="text-[10px] font-bold uppercase tracking-[0.22em] text-gold">Ubicación Exacta</span>
-            <h4 class="mt-1 font-serif text-2xl font-bold text-emeraldDeep">Cómo llegar sin perderse</h4>
-            <div class="mt-4 rounded-2xl border border-gold/30 bg-white p-4 shadow-sm text-left">
-              <div class="flex items-center gap-3">
-                <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-emeraldDeep text-goldLight">
-                  <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                </span>
-                <div>
-                  <span class="block text-xs font-bold text-emeraldDeep">Iglesia &amp; Local de Recepción</span>
-                  <span class="block text-[11px] text-inkSoft">Ruta GPS directa en Google Maps</span>
-                </div>
-              </div>
-              <div class="mt-3 rounded-full bg-emeraldDeep py-2 text-center text-xs font-semibold text-goldLight">Abrir en Google Maps ↗</div>
-              <div class="mt-2 rounded-full border border-emeraldDeep/20 bg-ivory py-2 text-center text-xs font-semibold text-emeraldDeep">Agendar en Google Calendar</div>
-            </div>
-          </div>
-          <p class="mt-4 text-center text-[11px] text-inkSoft">Tus invitados guardan la fecha y llegan puntuales.</p>
-        `
-      },
-      {
-        id: 'sobre',
-        badge: 'Efecto Wow',
-        title: 'Sobre Animado 3D + Música',
-        short: 'Apertura cinematográfica con tu canción sonando al instante.',
-        screenHtml: `
-          <div class="text-center">
-            <span class="text-[10px] font-bold uppercase tracking-[0.22em] text-gold">Apertura Cinematográfica</span>
-            <h4 class="mt-1 font-serif text-2xl font-bold text-emeraldDeep">Emociona desde el segundo 1</h4>
-            <div class="mx-auto mt-4 rounded-2xl bg-emeraldDeep p-5 text-ivory shadow-md">
-              <span class="inline-flex h-12 w-12 items-center justify-center rounded-full gold-gradient text-emeraldDeep font-serif text-xl font-bold shadow">✦</span>
-              <p class="mt-3 font-serif text-xl text-white">Toca el sobre para abrir</p>
-              <div class="mt-4 flex items-end justify-center gap-1 h-6">
-                <span class="eq-bar w-1 h-4 bg-goldLight rounded-full"></span>
-                <span class="eq-bar w-1 h-6 bg-goldLight rounded-full" style="animation-delay:0.2s"></span>
-                <span class="eq-bar w-1 h-3 bg-goldLight rounded-full" style="animation-delay:0.4s"></span>
-                <span class="eq-bar w-1 h-5 bg-goldLight rounded-full" style="animation-delay:0.15s"></span>
-                <span class="eq-bar w-1 h-4 bg-goldLight rounded-full" style="animation-delay:0.35s"></span>
-              </div>
-              <span class="mt-2 block text-[10px] tracking-widest uppercase text-goldLight">Reproduciendo tu canción</span>
-            </div>
-          </div>
-          <p class="mt-4 text-center text-[11px] text-inkSoft">Compatible con canción favorita o canción propia.</p>
-        `
-      },
-      {
-        id: 'itinerario',
-        badge: 'Todo en Orden',
-        title: 'Cuenta Regresiva + Itinerario',
-        short: 'Reloj en vivo, horarios del día, vestimenta y envíos ilimitados.',
-        screenHtml: `
-          <div>
-            <span class="block text-center text-[10px] font-bold uppercase tracking-[0.22em] text-gold">Cuenta Regresiva</span>
-            <div class="mt-2 grid grid-cols-4 gap-1.5 text-center">
-              <div class="rounded-xl bg-emeraldDeep py-2 text-white"><span class="block font-serif text-lg font-bold">18</span><span class="text-[9px] text-goldLight">DÍAS</span></div>
-              <div class="rounded-xl bg-emeraldDeep py-2 text-white"><span class="block font-serif text-lg font-bold">09</span><span class="text-[9px] text-goldLight">HRS</span></div>
-              <div class="rounded-xl bg-emeraldDeep py-2 text-white"><span class="block font-serif text-lg font-bold">42</span><span class="text-[9px] text-goldLight">MIN</span></div>
-              <div class="rounded-xl bg-emeraldDeep py-2 text-white"><span class="block font-serif text-lg font-bold">15</span><span class="text-[9px] text-goldLight">SEG</span></div>
-            </div>
-            <div class="mt-4 space-y-2 text-xs">
-              <div class="flex justify-between rounded-xl bg-white px-3 py-2 border border-gold/20"><strong>4:00 p. m.</strong><span class="text-inkSoft">Ceremonia</span></div>
-              <div class="flex justify-between rounded-xl bg-white px-3 py-2 border border-gold/20"><strong>6:00 p. m.</strong><span class="text-inkSoft">Recepción y Brindis</span></div>
-              <div class="flex justify-between rounded-xl bg-white px-3 py-2 border border-gold/20"><strong>Dress Code</strong><span class="text-emeraldDeep font-semibold">Elegante</span></div>
-            </div>
-          </div>
-          <p class="mt-4 text-center text-[11px] text-inkSoft">Envíos ilimitados sin pagar por tarjeta impresa.</p>
-        `
-      }
-    ];
-
-    const state = {
-      activeCategory: 'all',
-      heroIndex: 0,
-      activeFeature: 'yape'
-    };
-
-    const featuredProjects = PROJECTS.filter((p) => p.featured);
-
-    function buildWhatsAppUrl(message) {
-      return `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(message)}`;
-    }
-
-    function renderFeatureTabs() {
-      const container = document.getElementById('featureTabs');
-      const screen = document.getElementById('featureScreen');
-      container.innerHTML = '';
-
-      FEATURES.forEach((feat) => {
-        const active = state.activeFeature === feat.id;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = active
-          ? 'text-left rounded-2xl border-2 border-goldLight bg-emeraldMid p-4 shadow-lg transition'
-          : 'text-left rounded-2xl border border-white/15 bg-white/5 p-4 transition hover:border-gold/50 hover:bg-white/10';
-        btn.innerHTML = `
-          <span class="block text-[10px] font-bold uppercase tracking-widest ${active ? 'text-goldLight' : 'text-goldLight/70'}">${feat.badge}</span>
-          <span class="mt-1 block font-serif text-xl font-bold text-white">${feat.title}</span>
-          <span class="mt-1 block text-xs leading-relaxed ${active ? 'text-ivory/90' : 'text-ivory/65'}">${feat.short}</span>
-        `;
-        btn.addEventListener('click', () => {
-          state.activeFeature = feat.id;
-          renderFeatureTabs();
-    renderCustomEvents();
-        });
-        container.appendChild(btn);
-        if (active) {
-          screen.innerHTML = feat.screenHtml;
-        }
-      });
-    }
-
-    function renderHeroSwitcher() {
-      const wrap = document.getElementById('heroSwitcher');
-      wrap.innerHTML = '';
-      featuredProjects.forEach((proj, idx) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        const isActive = idx === state.heroIndex;
-        btn.className = isActive
-          ? 'rounded-full bg-emeraldDeep px-3 py-1 text-[11px] font-semibold text-goldLight shadow-sm transition'
-          : 'rounded-full border border-gold/30 bg-white px-3 py-1 text-[11px] font-medium text-inkSoft transition hover:border-gold hover:text-emeraldDeep';
-        btn.textContent = proj.title.replace('Boda ', '').replace('XV años de ', 'XV ');
-        btn.addEventListener('click', () => {
-          state.heroIndex = idx;
-          updateHeroPreview();
-          renderHeroSwitcher();
-        });
-        wrap.appendChild(btn);
-      });
-    }
-
-    function updateHeroPreview() {
-      const proj = featuredProjects[state.heroIndex];
-      document.getElementById('heroFrame').src = proj.url;
-      document.getElementById('heroActiveName').textContent = proj.title;
-      document.getElementById('heroOpenFull').href = proj.url;
-      document.getElementById('heroCardCat').textContent = `${proj.categoryLabel} · Demo en vivo`;
-      document.getElementById('heroCardTitle').textContent = proj.title;
-      document.getElementById('heroCardNote').textContent = proj.styleNote;
-      document.getElementById('heroBackdropImg').src = proj.img;
-    }
-
-    function updateBuilder() {
-      const hasWeb = document.getElementById('chkWeb').checked;
-      const hasVideo = document.getElementById('chkVideo').checked;
-      const hasMusic = document.getElementById('chkMusic').checked;
-      const isFirstModel = document.getElementById('chkFirstModel').checked;
-      const eventType = document.getElementById('eventTypeSelect').value;
-
-      document.getElementById('priceWebLabel').textContent = isFirstModel ? 'S/ 50' : 'S/ 70';
-      document.getElementById('priceVideoLabel').textContent = isFirstModel ? 'S/ 40' : 'S/ 50';
-      document.getElementById('priceMusicLabel').textContent = isFirstModel ? 'S/ 10' : 'S/ 20';
-
-      const standardRegular = (hasWeb ? 70 : 0) + (hasVideo ? 50 : 0) + (hasMusic ? 20 : 0);
-      let finalPrice = standardRegular;
-      let planName = 'Paquete Personalizado';
-      let badgeText = 'Precio estándar';
-      let savingsText = 'Combina Web + Video MP4 para activar descuento combo.';
-      const items = [];
-      if (hasWeb) items.push('Invitación Web Interactiva');
-      if (hasVideo) items.push('Video Invitación MP4 3D');
-      if (hasMusic) items.push('Música Personalizada');
-
-      if (items.length === 0) {
-        finalPrice = 0;
-        planName = 'Selecciona al menos una opción';
-        badgeText = 'Elige tu formato';
-        savingsText = 'Marca Web, Video MP4 o Música para calcular tu total.';
-      } else if (isFirstModel) {
-        if (hasWeb && hasVideo && hasMusic) {
-          finalPrice = 80;
-          planName = 'Pack Primer Modelo (Los 3)';
-          badgeText = '★ Promo 1.er Modelo · Ahorras S/ 60';
-          savingsText = '¡Promoción exclusiva aplicada! Los 3 servicios por S/ 80 por estrenar categoría.';
-        } else {
-          finalPrice = (hasWeb ? 50 : 0) + (hasVideo ? 40 : 0) + (hasMusic ? 10 : 0);
-          planName = items.length === 1 ? `${items[0]} (1.er Modelo)` : 'Paquete Primer Modelo';
-          badgeText = `★ Promo 1.er Modelo · Ahorras S/ ${standardRegular - finalPrice}`;
-          savingsText = 'Si te llevas los 3 juntos (Web + Video + Música) pagas solo S/ 80.';
-        }
-      } else {
-        if (hasWeb && hasVideo && hasMusic) {
-          finalPrice = 110;
-          planName = 'Combo VIP Full';
-          badgeText = 'Combo VIP · Ahorras S/ 30';
-          savingsText = '¡Descuento Combo VIP aplicado! Ahorras S/ 30.';
-        } else if (hasWeb && hasVideo && !hasMusic) {
-          finalPrice = 100;
-          planName = 'Combo Dúo';
-          badgeText = 'Combo Dúo · Ahorras S/ 20';
-          savingsText = '¡Descuento Combo Dúo aplicado! Ahorras S/ 20 (por solo S/ 10 más agrega tu canción personalizada).';
-        } else if (items.length === 1) {
-          planName = items[0];
-          badgeText = 'Servicio individual';
-        }
-      }
-
-      document.getElementById('builderPlanName').textContent = planName;
-      document.getElementById('builderItemsText').textContent = items.length ? items.join(' + ') : 'Ningún servicio seleccionado';
-      document.getElementById('builderTotal').textContent = `S/ ${finalPrice}`;
-
-      const regEl = document.getElementById('builderRegular');
-      if (finalPrice < standardRegular) {
-        regEl.textContent = `S/ ${standardRegular}`;
-        regEl.classList.remove('hidden');
-      } else {
-        regEl.classList.add('hidden');
-      }
-
-      document.getElementById('builderBadge').textContent = badgeText;
-      document.getElementById('builderSavings').textContent = savingsText;
-
-      const btn = document.getElementById('builderWhatsappBtn');
-      if (items.length === 0) {
-        btn.href = buildWhatsAppUrl(`Hola CyP Invitaciones, quiero cotizar una invitación para mi ${eventType}.`);
-      } else if (isFirstModel) {
-        btn.href = buildWhatsAppUrl(
-          `Hola CyP Invitaciones, quiero ser su PRIMER MODELO para "${eventType}" con "${planName}" (${items.join(' + ')}) a S/ ${finalPrice} ✨`
-        );
-      } else {
-        btn.href = buildWhatsAppUrl(
-          `Hola CyP Invitaciones, quiero pedir "${planName}" (${items.join(' + ')}) a S/ ${finalPrice} para mi ${eventType} ✨`
-        );
-      }
-    }
-
-    function selectPromoEventInBuilder(selectValue) {
-      const sel = document.getElementById('eventTypeSelect');
-      sel.value = selectValue;
-      document.getElementById('chkFirstModel').checked = true;
-      document.getElementById('chkWeb').checked = true;
-      document.getElementById('chkVideo').checked = true;
-      document.getElementById('chkMusic').checked = true;
-      updateBuilder();
-      document.getElementById('arma-tu-pedido').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-
-    function renderFilters() {
-      const bar = document.getElementById('filterBar');
-      bar.innerHTML = '';
-      CATEGORIES.forEach((cat) => {
-        const count = cat.id === 'all' ? PROJECTS.length : PROJECTS.filter((p) => p.category === cat.id).length;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        const active = state.activeCategory === cat.id;
-        if (cat.isPromo) {
-          btn.className = active
-            ? 'shrink-0 rounded-full bg-waDeep px-4 py-2 text-xs sm:text-sm font-bold text-white shadow-sm transition'
-            : 'shrink-0 rounded-full border border-waGreen/50 bg-waLight/45 px-4 py-2 text-xs sm:text-sm font-semibold text-waDeep transition hover:bg-waGreen hover:text-white';
-          btn.textContent = `★ ${cat.label} (Promo)`;
-        } else {
-          btn.className = active
-            ? 'shrink-0 rounded-full bg-emeraldDeep px-4 py-2 text-xs sm:text-sm font-semibold text-goldLight shadow-sm transition'
-            : 'shrink-0 rounded-full border border-gold/30 bg-white px-4 py-2 text-xs sm:text-sm font-medium text-inkSoft transition hover:border-gold hover:text-emeraldDeep';
-          btn.textContent = `${cat.label} (${count})`;
-        }
-        btn.addEventListener('click', () => {
-          state.activeCategory = cat.id;
-          renderFilters();
-          renderProjects();
-        });
-        bar.appendChild(btn);
-      });
-    }
-
-    function openPreviewModal(project) {
-      const modal = document.getElementById('previewModal');
-      document.getElementById('modalCategory').textContent = project.categoryLabel;
-      document.getElementById('modalTitle').textContent = project.title;
-      document.getElementById('modalFrame').src = project.url;
-      document.getElementById('modalFullLink').href = project.url;
-      document.getElementById('modalOrderLink').href = buildWhatsAppUrl(
-        `Hola CyP Invitaciones, me gustó el modelo "${project.title}" y quiero una invitación parecida ✨`
-      );
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closePreviewModal() {
-      const modal = document.getElementById('previewModal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      document.getElementById('modalFrame').src = 'about:blank';
-      document.body.style.overflow = '';
-    }
-
-    function renderProjects() {
-      const grid = document.getElementById('projectsGrid');
-      const list = state.activeCategory === 'all'
-        ? PROJECTS
-        : PROJECTS.filter((p) => p.category === state.activeCategory);
-
-      grid.innerHTML = '';
-
-      if (list.length === 0) {
-        const ev = CUSTOM_EVENTS.find((e) => e.id === state.activeCategory) || CUSTOM_EVENTS[0];
-        document.getElementById('projectCounter').textContent = '★ Cupo disponible: Sé nuestro 1.er Modelo';
-        const promoCard = document.createElement('div');
-        promoCard.className = 'sm:col-span-2 lg:col-span-3 overflow-hidden rounded-3xl border-2 border-waGreen bg-emeraldDeep p-6 sm:p-8 text-ivory shadow-xl';
-        promoCard.innerHTML = `
-          <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-            <div class="max-w-xl">
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-waGreen/20 border border-waGreen/50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-waLight">
-                ${ev.icon} Categoría Nueva · Promo Primer Modelo
-              </span>
-              <h3 class="mt-3 font-serif text-3xl sm:text-4xl font-bold text-white">¡Estrena nuestra categoría de ${ev.title}!</h3>
-              <p class="mt-2 text-sm text-ivory/85">${ev.desc}</p>
-              <p class="mt-3 text-xs text-goldLight font-semibold">
-                Por ser quien se atreve a estrenar este modelo en nuestro catálogo, accedes a tarifa especial: Web S/ 50 · Video MP4 S/ 40 · Música S/ 10 · o los 3 juntos a solo S/ 80.
-              </p>
-            </div>
-            <div class="flex flex-col gap-2.5 sm:min-w-[270px]">
-              <a
-                href="${buildWhatsAppUrl(`Hola CyP Invitaciones, quiero ser su PRIMER MODELO en ${ev.title} con la promo exclusiva (Web S/ 50, Video S/ 40, Música S/ 10 o los 3 a S/ 80) ✨`)}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="wa-btn inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-bold text-white shadow-lg transition hover:brightness-105"
-              >
-                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-                <span>Pedir Promo 1.er Modelo · S/ 80</span>
-              </a>
-              <button
-                type="button"
-                id="emptyStateBuilderBtn"
-                class="inline-flex items-center justify-center rounded-full border border-gold/45 bg-emeraldMid px-5 py-2.5 text-xs font-semibold text-goldLight transition hover:bg-gold hover:text-emeraldDeep"
-              >
-                Personalizar en el cotizador →
-              </button>
-            </div>
-          </div>
-        `;
-        promoCard.querySelector('#emptyStateBuilderBtn').addEventListener('click', () => selectPromoEventInBuilder(ev.selectValue));
-        grid.appendChild(promoCard);
-        return;
-      }
-
-      document.getElementById('projectCounter').textContent =
-        list.length === 1 ? '1 invitación disponible' : `${list.length} invitaciones disponibles`;
-      list.forEach((proj) => {
-        const card = document.createElement('article');
-        card.className = 'group card-lift flex flex-col overflow-hidden rounded-3xl border border-gold/25 bg-white shadow-sm';
-        card.innerHTML = `
-          <div class="relative aspect-[4/3] w-full overflow-hidden bg-emeraldDeep">
-            <img src="${proj.img}" alt="${proj.title}" loading="lazy" class="img-zoom h-full w-full object-cover" />
-            <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/90 via-emeraldDeep/25 to-transparent"></div>
-            <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between text-[10px] font-bold uppercase tracking-widest">
-              <span class="rounded-full bg-emeraldDeep/85 px-2.5 py-1 text-goldLight backdrop-blur-sm border border-gold/30">${proj.categoryLabel}</span>
-              <span class="rounded-full bg-white/95 px-2.5 py-1 text-emeraldDeep shadow-sm">${proj.tag}</span>
-            </div>
-            <div class="absolute bottom-3.5 left-4 right-4 text-white">
-              <h3 class="font-serif text-2xl font-bold leading-tight drop-shadow-sm">${proj.title}</h3>
-              <p class="mt-1 text-xs text-ivory/90">${proj.styleNote}</p>
-            </div>
-          </div>
-          <div class="flex flex-1 flex-col justify-between p-4 sm:p-5">
-            <div class="flex items-center justify-between border-b border-gold/15 pb-3 text-xs">
-              <span class="font-medium text-inkSoft">Web <strong class="text-emeraldDeep">S/ 70</strong> · Video <strong class="text-emeraldDeep">S/ 50</strong></span>
-              <span class="rounded-full bg-sand px-2.5 py-0.5 font-semibold text-emeraldDeep border border-gold/25">Música +S/ 20</span>
-            </div>
-            <div class="mt-4 flex items-center gap-2.5">
-              <button type="button" data-preview="${proj.id}" class="flex-1 rounded-full border border-emeraldDeep/20 bg-ivory px-3.5 py-2.5 text-xs sm:text-sm font-semibold text-emeraldDeep transition hover:border-gold hover:bg-sand">
-                Probar en vivo
-              </button>
-              <a
-                href="${buildWhatsAppUrl(`Hola CyP Invitaciones, me gustó "${proj.title}" y quiero una invitación parecida ✨`)}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="wa-btn inline-flex flex-1 items-center justify-center gap-1.5 rounded-full px-3.5 py-2.5 text-center text-xs sm:text-sm font-bold text-white shadow-sm transition hover:brightness-105"
-              >
-                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-                <span>Pedir esta</span>
-              </a>
-            </div>
-          </div>
-        `;
-        card.querySelector(`[data-preview="${proj.id}"]`).addEventListener('click', () => openPreviewModal(proj));
-        grid.appendChild(card);
-      });
-    }
-
-    // Smooth Scroll Reveal
-    function initReveal() {
-      const els = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window)) {
-        els.forEach((el) => el.classList.add('visible'));
-        return;
-      }
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.08 });
-      els.forEach((el) => io.observe(el));
-    }
-
-    function renderCustomEvents() {
-      const grid = document.getElementById('customEventsGrid');
-      if (!grid) return;
-      grid.innerHTML = '';
-      CUSTOM_EVENTS.forEach((ev) => {
-        const card = document.createElement('article');
-        card.className = 'card-lift flex flex-col justify-between rounded-2xl border border-gold/30 bg-white p-5 shadow-sm';
-        card.innerHTML = `
-          <div>
-            <div class="flex items-center justify-between gap-2">
-              <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-sand text-2xl">${ev.icon}</span>
-              <span class="rounded-full bg-waLight px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-waDeep">Promo 1.er Modelo</span>
-            </div>
-            <h4 class="mt-3 font-serif text-xl font-bold leading-snug text-emeraldDeep">${ev.title}</h4>
-            <p class="mt-1.5 text-xs leading-relaxed text-inkSoft">${ev.desc}</p>
-          </div>
-          <div class="mt-4 border-t border-gold/15 pt-3">
-            <p class="text-[11px] font-semibold text-emeraldDeep">Web S/ 50 · Video S/ 40 · Música S/ 10 · <span class="text-waDeep">Todo S/ 80</span></p>
-            <a
-              href="${buildWhatsAppUrl(`Hola CyP Invitaciones, quiero ser su PRIMER MODELO para ${ev.title} con la promoción exclusiva (Web S/ 50, Video S/ 40, Música S/ 10 o los 3 a S/ 80) ✨`)}"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="wa-btn mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-3.5 py-2.5 text-xs font-bold text-white shadow-sm transition hover:brightness-105"
-            >
-              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
-              <span>Ser el 1.er modelo</span>
-            </a>
-          </div>
-        `;
-        grid.appendChild(card);
-      });
-    }
-
-    document.getElementById('chkWeb').addEventListener('change', updateBuilder);
-    document.getElementById('chkVideo').addEventListener('change', updateBuilder);
-    document.getElementById('chkMusic').addEventListener('change', updateBuilder);
-    document.getElementById('chkFirstModel').addEventListener('change', updateBuilder);
-    document.getElementById('eventTypeSelect').addEventListener('change', (e) => {
-      const opt = e.target.options[e.target.selectedIndex];
-      document.getElementById('chkFirstModel').checked = opt.dataset.promo === 'true';
-      updateBuilder();
-    });
-    document.getElementById('closeModalBtn').addEventListener('click', closePreviewModal);
-    document.getElementById('previewModal').addEventListener('click', (e) => {
-      if (e.target.id === 'previewModal') closePreviewModal();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closePreviewModal();
-    });
-
-    renderFeatureTabs();
-    renderHeroSwitcher();
-    updateHeroPreview();
-    updateBuilder();
-    renderFilters();
-    renderProjects();
-    initReveal();
-  </script>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>

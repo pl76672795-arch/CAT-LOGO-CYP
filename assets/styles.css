@@ -1,0 +1,207 @@
+/* ==========================================================================
+   CyP Invitaciones para Eventos — Sistema Visual Editorial 2026
+   ========================================================================== */
+:root {
+  --ivory: #FAF7F1;
+  --sand: #F1E9DC;
+  --emerald-deep: #0D1B14;
+  --emerald-mid: #162B20;
+  --gold: #B88D3B;
+  --gold-light: #E8CB8B;
+  --ink: #1A1612;
+  --ink-soft: #5A5046;
+  --wa-green: #25D366;
+  --wa-hover: #1EBE5D;
+  --wa-dark: #128C7E;
+  --wa-deep: #075E54;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--ink);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Luxury Textures & Gradients */
+.gold-gradient {
+  background: linear-gradient(135deg, #D9B464 0%, #F4DFAA 48%, #B48632 100%);
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #EED394 0%, #C79942 50%, #F5E2B2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.emerald-hero-bg {
+  background:
+    radial-gradient(circle at 18% 15%, rgba(232, 203, 139, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(37, 211, 102, 0.08) 0%, transparent 42%),
+    linear-gradient(160deg, #0A1510 0%, #102319 52%, #0C1A13 100%);
+}
+
+.paper-pattern {
+  background-image: radial-gradient(rgba(184, 141, 59, 0.14) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.hairline-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(184, 141, 59, 0.55), transparent);
+}
+
+/* Editorial Cards */
+.lux-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(184, 141, 59, 0.22);
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.lux-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(184, 141, 59, 0.58);
+  box-shadow: 0 24px 48px -18px rgba(13, 27, 20, 0.16);
+}
+
+.lux-card img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lux-card:hover img {
+  transform: scale(1.06);
+}
+
+/* Official WhatsApp Buttons */
+.btn-wa {
+  background: linear-gradient(135deg, #25D366 0%, #1DB954 100%);
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px -8px rgba(37, 211, 102, 0.55);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.btn-wa:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -6px rgba(37, 211, 102, 0.68);
+  filter: brightness(1.03);
+}
+
+/* Floating WhatsApp Pulse */
+@keyframes waPulse {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.58); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.wa-float-pulse {
+  animation: waPulse 2.3s infinite;
+}
+
+/* Audio Equalizer Bars */
+.eq-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 16px;
+}
+
+.eq-bars span {
+  display: block;
+  width: 3px;
+  border-radius: 99px;
+  background: currentColor;
+  height: 5px;
+  transition: height 0.2s ease;
+}
+
+.is-playing .eq-bars span:nth-child(1) { animation: eqBounce 0.8s ease-in-out infinite; }
+.is-playing .eq-bars span:nth-child(2) { animation: eqBounce 0.6s ease-in-out 0.15s infinite; }
+.is-playing .eq-bars span:nth-child(3) { animation: eqBounce 0.9s ease-in-out 0.3s infinite; }
+.is-playing .eq-bars span:nth-child(4) { animation: eqBounce 0.7s ease-in-out 0.45s infinite; }
+
+@keyframes eqBounce {
+  0%, 100% { height: 4px; }
+  50% { height: 16px; }
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Phone Mockup Frame */
+.phone-bezel {
+  background: linear-gradient(145deg, #1E2421 0%, #0C110E 100%);
+  box-shadow: 0 32px 64px -20px rgba(10, 21, 16, 0.48), inset 0 0 0 2px rgba(232, 203, 139, 0.26);
+}
+
+/* Active Nav Pill */
+.nav-link-active {
+  color: #0D1B14;
+  background: rgba(184, 141, 59, 0.16);
+  border-color: rgba(184, 141, 59, 0.45);
+}
+
+/* Custom Range Slider for Audio */
+input[type="range"].audio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].audio-range::-webkit-slider-runnable-track {
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(232, 203, 139, 0.28);
+}
+
+input[type="range"].audio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 999px;
+  background: #E8CB8B;
+  margin-top: -4.5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* FAQ Accordion */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item[data-open="true"] .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-item[data-open="true"] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .wa-float-pulse { animation: none; }
+}

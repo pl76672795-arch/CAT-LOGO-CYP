@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preguntas Frecuentes y Compra Segura | CyP Invitaciones</title>
+  <meta name="description" content="Todo sobre tiempos de entrega (24–48 h), pago 50/50 con Yape o Plin, correcciones incluidas, QR de Yape/Plin y envíos ilimitados." />
+  <link rel="icon" type="image/webp" href="assets/logo_cyp.webp" />
+  <link rel="apple-touch-icon" href="assets/logo_cyp.webp" />
+  <link rel="canonical" href="https://cyp-catalogo-evento.vercel.app/preguntas.html" />
+
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CyP Invitaciones para Eventos" />
+  <meta property="og:url" content="https://cyp-catalogo-evento.vercel.app/preguntas.html" />
+  <meta property="og:title" content="Preguntas Frecuentes y Compra Segura | CyP Invitaciones" />
+  <meta property="og:description" content="Todo sobre tiempos de entrega (24–48 h), pago 50/50 con Yape o Plin, correcciones incluidas, QR de Yape/Plin y envíos ilimitados." />
+  <meta property="og:image" content="https://cyp-catalogo-evento.vercel.app/assets/og_preview.jpg" />
+  <meta property="og:image:secure_url" content="https://cyp-catalogo-evento.vercel.app/assets/og_preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_PE" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Preguntas Frecuentes y Compra Segura | CyP Invitaciones" />
+  <meta name="twitter:description" content="Todo sobre tiempos de entrega (24–48 h), pago 50/50 con Yape o Plin, correcciones incluidas, QR de Yape/Plin y envíos ilimitados." />
+  <meta name="twitter:image" content="https://cyp-catalogo-evento.vercel.app/assets/og_preview.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F1',
+            sand: '#F1E9DC',
+            emeraldDeep: '#0D1B14',
+            emeraldMid: '#162B20',
+            gold: '#B88D3B',
+            goldLight: '#E8CB8B',
+            ink: '#1A1612',
+            inkSoft: '#5A5046',
+            waGreen: '#25D366',
+            waHover: '#1EBE5D',
+            waDark: '#128C7E',
+            waDeep: '#075E54',
+            waLight: '#E7FFDB'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-page="preguntas" class="min-h-screen flex flex-col bg-ivory text-ink selection:bg-gold/30 selection:text-emeraldDeep">
+  <div id="site-header"></div>
+
+  <main class="flex-1">
+
+    <section class="emerald-hero-bg py-12 text-ivory sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="grid items-center gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <span class="text-xs font-bold uppercase tracking-[0.24em] text-goldLight">Transparencia Total</span>
+            <h1 class="mt-2 font-serif text-4xl font-bold text-white sm:text-5xl">Preguntas Frecuentes</h1>
+            <p class="mt-3 max-w-2xl text-sm text-ivory/80">
+              Resolvemos todas tus dudas sobre tiempos de entrega, envíos de fotos, correcciones, seguridad del QR de Yape/Plin y modalidades de pago.
+            </p>
+          </div>
+          <div class="lg:col-span-5" data-audio-guide="preguntas" data-variant="dark"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-14 sm:py-20">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <!-- Buscador de Preguntas -->
+        <div class="relative mb-8">
+          <input id="faq-search" type="search" placeholder="Busca tu duda (ej. Yape, entrega, cambios, provincia, música...)" class="w-full rounded-full border border-gold/40 bg-white py-3.5 pl-12 pr-5 text-sm text-emeraldDeep shadow-sm focus:border-emeraldDeep focus:outline-none" />
+          <svg class="absolute left-4 top-4 h-4 w-4 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"/></svg>
+        </div>
+
+        <!-- Lista de 16 FAQs -->
+        <div id="faq-list" class="space-y-3"></div>
+
+        <!-- Bloque de Garantía y Cierre -->
+        <div class="mt-12 rounded-3xl border-2 border-gold/45 bg-emeraldDeep p-8 text-center text-ivory shadow-xl">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-goldLight">Compra 100% Segura</span>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">¿Te quedó alguna otra consulta?</h2>
+          <p class="mx-auto mt-2 max-w-xl text-sm text-ivory/80">
+            Te atendemos personalmente por WhatsApp, te mostramos ejemplos para tu evento y separas tu diseño con el 50% por Yape o Plin.
+          </p>
+          <a href="https://wa.me/51969277412?text=Hola%20CyP%20Invitaciones%2C%20tengo%20una%20consulta%20antes%20de%20hacer%20mi%20pedido%20%E2%9C%A8" target="_blank" rel="noopener" class="btn-wa mt-6 inline-flex items-center gap-2 rounded-full px-8 py-4 text-sm font-bold">
+            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.36L2.5 22l4.78-1.25A9.96 9.96 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.31-5.1-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>
+            <span>Hablar por WhatsApp ahora</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
