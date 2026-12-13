@@ -1,3 +1,4 @@
+import AnimatedCounter from '../components/AnimatedCounter';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
@@ -47,7 +48,7 @@ export default function Home() {
                   to="/catalogo"
                   className="btn-gold inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-extrabold"
                 >
-                  <span>Explorar 18 Diseños en Vivo</span>
+                  <span>Explorar 19 Diseños en Vivo</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <a
@@ -63,10 +64,10 @@ export default function Home() {
 
               <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
                 {[
-                  { label: 'Web Interactiva', price: 'S/ 70', to: '/precios' },
-                  { label: 'Video MP4 3D', price: 'S/ 50', to: '/videos-musica' },
-                  { label: 'Música Extra', price: 'S/ 20', to: '/videos-musica' },
-                  { label: 'Combo VIP Full', price: 'S/ 110', to: '/precios', gold: true },
+                  { label: 'Web Interactiva', val: 70, to: '/precios' },
+                  { label: 'Regalos en Vivo', val: 90, to: '/precios' },
+                  { label: 'Video MP4 3D', val: 50, to: '/videos-musica' },
+                  { label: 'Combo VIP Full', val: 110, to: '/precios', gold: true },
                 ].map((item) => (
                   <Link
                     key={item.label}
@@ -78,7 +79,9 @@ export default function Home() {
                     }`}
                   >
                     <span className="block text-[10px] font-bold uppercase tracking-wider text-goldGlow">{item.label}</span>
-                    <span className="mt-0.5 block font-display text-2xl font-bold text-white">{item.price}</span>
+                    <span className="mt-0.5 block font-display text-2xl font-bold text-white">
+                      <AnimatedCounter value={item.val} prefix="S/ " />
+                    </span>
                   </Link>
                 ))}
               </div>
@@ -145,7 +148,7 @@ export default function Home() {
               to="/catalogo"
               className="inline-flex items-center gap-2 rounded-full border border-amber-300/40 bg-amber-300/10 px-6 py-3 text-xs font-bold text-goldGlow transition hover:bg-amber-300/20"
             >
-              <span>Ver los 18 modelos completos</span>
+              <span>Ver los 19 modelos completos</span>
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>

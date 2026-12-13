@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Camera, Calendar, Gift, MapPin, MailOpen, CheckCircle2 } from 'lucide-react';
+import { Camera, Calendar, Gift, MapPin, MailOpen, CheckCircle2, Sparkles } from 'lucide-react';
 import AudioGuideBar from '../components/AudioGuideBar';
 
 const MODULES = [
+  { id: 'regalos', badge: 'Nuevo · S/ 90', title: 'Sistema de Regalos en Vivo', short: 'Tus invitados reservan su regalo en tiempo real para no repetir.', icon: Sparkles },
   { id: 'yape', badge: 'Regalos sin Estrés', title: 'QR de Yape / Plin', short: 'Mesa de regalos moderna con QR descargable en 1 toque.', icon: Gift },
   { id: 'fotos', badge: 'Recuerdos en Vivo', title: 'QR Grupo WhatsApp de Fotos', short: 'Recopila todas las fotos y videos que graben tus invitados.', icon: Camera },
   { id: 'rsvp', badge: 'Organización', title: 'Confirmación RSVP a WhatsApp', short: 'Nombre, acompañantes y mensaje llegan directo a tu chat.', icon: CheckCircle2 },
@@ -12,8 +13,21 @@ const MODULES = [
   { id: 'itinerario', badge: 'Todo en Orden', title: 'Cuenta Regresiva + Itinerario', short: 'Reloj en vivo, horarios, dress code y envíos ilimitados.', icon: Calendar },
 ];
 
+const DEMO_GIFTS = [
+  { id: 'g1', name: 'Cochecito de paseo', reserved: false },
+  { id: 'g2', name: 'Set de pañales (Talla M)', reserved: true },
+  { id: 'g3', name: 'Bañera ergonómica', reserved: false },
+];
+
 export default function Funciones() {
-  const [active, setActive] = useState('yape');
+  const [active, setActive] = useState('regalos');
+  const [gifts, setGifts] = useState(DEMO_GIFTS);
+
+  function toggleGift(id) {
+    setGifts((prev) =>
+      prev.map((g) => (g.id === id ? { ...g, reserved: !g.reserved } : g))
+    );
+  }
 
   return (
     <div className="py-12 sm:py-16">
@@ -64,10 +78,52 @@ export default function Funciones() {
 
           {/* 3D Smartphone Preview */}
           <div className="lg:col-span-5">
-            <div className="mx-auto max-w-[320px] rounded-[46px] border-2 border-amber-300/40 bg-emeraldObsidian-950 p-3.5 shadow-goldGlow">
-              <div className="min-h-[430px] rounded-[36px] bg-gradient-to-b from-emeraldObsidian-900 to-emeraldObsidian-950 p-6 flex flex-col justify-between text-center border border-white/10">
+            <div className="mx-auto max-w-[330px] rounded-[46px] border-2 border-amber-300/40 bg-emeraldObsidian-950 p-3.5 shadow-goldGlow">
+              <div className="min-h-[450px] rounded-[36px] bg-gradient-to-b from-emeraldObsidian-900 to-emeraldObsidian-950 p-6 flex flex-col justify-between text-center border border-white/10">
                 <div className="mx-auto h-1.5 w-16 rounded-full bg-white/20" />
                 <div className="my-auto py-4">
+                  {active === 'regalos' && (
+                    <>
+                      <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-goldGlow">
+                        Toca un regalo para probar
+                      </span>
+                      <h4 className="mt-1.5 font-display text-2xl font-bold text-white">Lista en Vivo</h4>
+                      <p className="mt-1 text-[11px] text-slate-400">
+                        Nadie repite obsequios: al reservar, se bloquea al instante.
+                      </p>
+                      <div className="mt-4 space-y-2 text-left">
+                        {gifts.map((g) => (
+                          <button
+                            key={g.id}
+                            type="button"
+                            onClick={() => toggleGift(g.id)}
+                            className={`flex w-full items-center justify-between rounded-xl border px-3 py-2.5 text-xs transition ${
+                              g.reserved
+                                ? 'border-emerald-400/40 bg-emerald-500/15 text-emerald-200'
+                                : 'border-amber-300/30 bg-white/5 text-white hover:bg-amber-300/15'
+                            }`}
+                          >
+                            <span className={g.reserved ? 'line-through opacity-80' : 'font-semibold'}>{g.name}</span>
+                            <span
+                              className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+                                g.reserved ? 'bg-emerald-500/30 text-emerald-200' : 'bg-amber-300/20 text-goldGlow'
+                              }`}
+                            >
+                              {g.reserved ? 'Reservado ✓' : 'Elegir'}
+                            </span>
+                          </button>
+                        ))}
+                      </div>
+                      <a
+                        href="https://invitacion-beby-shower.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-4 inline-block text-[11px] font-bold text-goldGlow underline underline-offset-2"
+                      >
+                        Ver demo real de Baby Shower ↗
+                      </a>
+                    </>
+                  )}
                   {active === 'yape' && (
                     <>
                       <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-goldGlow">Mesa de Regalos</span>

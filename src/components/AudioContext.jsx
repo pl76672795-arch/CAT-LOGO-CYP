@@ -4,12 +4,16 @@ import { AUDIO_GUIDES } from '../data/invitesData';
 
 const AudioCtx = createContext(null);
 const MUSIC_LOOP_SRC = '/assets/audio/musica_fondo_loop.mp3';
+const VOL_DUCKED = 0.22;
+const VOL_FULL = 0.85;
 
 export function AudioProvider({ children }) {
   const { pathname } = useLocation();
-  const audioRef = useRef(null);
+  const voiceRef = useRef(null);
+  const bgRef = useRef(null);
   const unlockedRef = useRef(false);
   const userPausedRef = useRef(false);
+  const fadeTimerRef = useRef(null);
 
   const [isPlaying, setIsPlaying] = useState(false);
   const [musicMode, setMusicMode] = useState(false);
@@ -18,17 +22,62 @@ export function AudioProvider({ children }) {
 
   const currentGuide = AUDIO_GUIDES[pathname] || AUDIO_GUIDES['/'];
 
+  function clearFade() {
+    if (fadeTimerRef.current) {
+      clearInterval(fadeTimerRef.current);
+      fadeTimerRef.current = null;
+    }
+  }
+
+  function fadeBgTo(targetVol) {
+    const bg = bgRef.current;
+    if (!bg) return;
+    clearFade();
+    const steps = 15;
+    const stepVal = (targetVol - bg.volume) / steps;
+    let count = 0;
+    fadeTimerRef.current = setInterval(() => {
+      count += 1;
+      if (!bgRef.current) {
+        clearFade();
+        return;
+      }
+      if (count >= steps) {
+        bgRef.current.volume = targetVol;
+        clearFade();
+      } else {
+        bgRef.current.volume = Math.max(0, Math.min(1, bgRef.current.volume + stepVal));
+      }
+    }, 60);
+  }
+
   function startTrackForPath(path) {
-    const audio = audioRef.current;
-    if (!audio) return;
+    const voice = voiceRef.current;
+    const bg = bgRef.current;
+    if (!voice || !bg) return;
+
     const guide = AUDIO_GUIDES[path] || AUDIO_GUIDES['/'];
+    clearFade();
     setMusicMode(false);
-    audio.loop = false;
-    audio.src = guide.src;
-    audio.currentTime = 0;
+
+    voice.pause();
+    voice.loop = false;
+    voice.src = guide.src;
+    voice.currentTime = 0;
+    voice.volume = 1.0;
+
+    if (guide.needsBed) {
+      bg.volume = VOL_DUCKED;
+    } else {
+      bg.pause();
+    }
 
     if (!userPausedRef.current) {
-      audio.play()
+      const promises = [voice.play()];
+      if (guide.needsBed && bg.paused) {
+        promises.push(bg.play());
+      }
+      Promise.all(promises)
         .then(() => {
           unlockedRef.current = true;
           setIsPlaying(true);
@@ -40,34 +89,65 @@ export function AudioProvider({ children }) {
   }
 
   useEffect(() => {
-    const audio = new Audio();
-    audio.preload = 'auto';
-    audioRef.current = audio;
+    const voice = new Audio();
+    voice.preload = 'auto';
+    voiceRef.current = voice;
+
+    const bg = new Audio(MUSIC_LOOP_SRC);
+    bg.preload = 'auto';
+    bg.loop = true;
+    bg.volume = VOL_DUCKED;
+    bgRef.current = bg;
 
     const onPlay = () => setIsPlaying(true);
-    const onPause = () => setIsPlaying(false);
-    const onTime = () => setCurrentTime(audio.currentTime || 0);
-    const onMeta = () => setDuration(audio.duration || 0);
-    const onEnded = () => {
-      // Seamlessly switch to continuous background song loop so the page NEVER goes silent
-      setMusicMode(true);
-      audio.src = MUSIC_LOOP_SRC;
-      audio.loop = true;
-      audio.currentTime = 0;
-      audio.play().catch(() => {});
+    const onPause = () => {
+      if (bg.paused) setIsPlaying(false);
+    };
+    const onTime = () => {
+      if (!voice.paused) {
+        setCurrentTime(voice.currentTime || 0);
+      }
+    };
+    const onMeta = () => setDuration(voice.duration || 0);
+
+    const onBgTime = () => {
+      if (voice.paused || voice.ended) {
+        setCurrentTime(bg.currentTime || 0);
+        if (bg.duration) setDuration(bg.duration);
+      }
     };
 
-    audio.addEventListener('play', onPlay);
-    audio.addEventListener('pause', onPause);
-    audio.addEventListener('timeupdate', onTime);
-    audio.addEventListener('loadedmetadata', onMeta);
-    audio.addEventListener('ended', onEnded);
+    const onEnded = () => {
+      // Smoothly bring up the continuous music loop so the site never goes silent
+      setMusicMode(true);
+      if (bg.paused) {
+        bg.currentTime = 0;
+        bg.volume = VOL_DUCKED;
+        bg.play().catch(() => {});
+      }
+      fadeBgTo(VOL_FULL);
+    };
 
-    // Unlock autoplay on first user gesture if browser blocked initial play
+    voice.addEventListener('play', onPlay);
+    voice.addEventListener('pause', onPause);
+    voice.addEventListener('timeupdate', onTime);
+    voice.addEventListener('loadedmetadata', onMeta);
+    voice.addEventListener('ended', onEnded);
+    bg.addEventListener('timeupdate', onBgTime);
+
     const unlock = () => {
       if (unlockedRef.current || userPausedRef.current) return;
-      if (audio.paused && audio.src) {
-        audio.play()
+      const guide = AUDIO_GUIDES[window.location.pathname] || AUDIO_GUIDES['/'];
+      const promises = [];
+      if (voice.paused && voice.src && !voice.ended) {
+        promises.push(voice.play());
+      }
+      if (guide.needsBed && bg.paused) {
+        bg.volume = VOL_DUCKED;
+        promises.push(bg.play());
+      }
+      if (promises.length) {
+        Promise.all(promises)
           .then(() => {
             unlockedRef.current = true;
             setIsPlaying(true);
@@ -81,36 +161,52 @@ export function AudioProvider({ children }) {
     window.addEventListener('keydown', unlock, { passive: true });
 
     return () => {
+      clearFade();
       window.removeEventListener('pointerdown', unlock);
       window.removeEventListener('touchstart', unlock);
       window.removeEventListener('keydown', unlock);
-      audio.pause();
+      voice.pause();
+      bg.pause();
     };
   }, []);
 
-  // Auto-play each section's narration whenever route changes
   useEffect(() => {
     userPausedRef.current = false;
     startTrackForPath(pathname);
   }, [pathname]);
 
   function togglePlay() {
-    const audio = audioRef.current;
-    if (!audio) return;
-    if (audio.paused) {
+    const voice = voiceRef.current;
+    const bg = bgRef.current;
+    if (!voice || !bg) return;
+
+    if (isPlaying) {
+      userPausedRef.current = true;
+      voice.pause();
+      bg.pause();
+      setIsPlaying(false);
+    } else {
       userPausedRef.current = false;
       unlockedRef.current = true;
-      audio.play().catch(() => {});
-    } else {
-      userPausedRef.current = true;
-      audio.pause();
+      const guide = AUDIO_GUIDES[pathname] || AUDIO_GUIDES['/'];
+      if (musicMode || voice.ended) {
+        bg.volume = VOL_FULL;
+        bg.play().then(() => setIsPlaying(true)).catch(() => {});
+      } else {
+        const promises = [voice.play()];
+        if (guide.needsBed) {
+          bg.volume = VOL_DUCKED;
+          promises.push(bg.play());
+        }
+        Promise.all(promises).then(() => setIsPlaying(true)).catch(() => {});
+      }
     }
   }
 
   function seekTo(pct) {
-    const audio = audioRef.current;
-    if (!audio || !audio.duration) return;
-    audio.currentTime = (pct / 100) * audio.duration;
+    const voice = voiceRef.current;
+    if (!voice || !voice.duration) return;
+    voice.currentTime = (pct / 100) * voice.duration;
   }
 
   return (

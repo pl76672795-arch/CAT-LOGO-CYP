@@ -6,7 +6,7 @@ export function waLink(msg) {
 
 export const NAV_LINKS = [
   { label: 'Inicio', to: '/' },
-  { label: 'Catálogo (18)', to: '/catalogo' },
+  { label: 'Catálogo (19)', to: '/catalogo' },
   { label: 'Demo Interactiva', to: '/funciones' },
   { label: 'Videos & Música', to: '/videos-musica' },
   { label: 'Precios y Combos', to: '/precios' },
@@ -18,13 +18,15 @@ export const AUDIO_GUIDES = {
   '/': {
     title: 'Bienvenida Oficial + Canción CyP',
     subtitle: 'Narrador comercial y tema original de CyP Invitaciones',
-    src: '/assets/presentacion_cyp.mp3',
-    script: 'Bienvenido a CyP Invitaciones para Eventos. Explora 18 diseños reales en vivo para bodas, XV años, bautizos y cumpleaños con sobre animado, QR de Yape/Plin, grupo de WhatsApp para fotos, GPS y confirmación directa a tu celular.',
+    src: '/assets/audio/v2_presentacion_cyp.wav',
+    needsBed: true,
+    script: 'Bienvenido a CyP Invitaciones para Eventos. Explora 19 diseños reales en vivo para bodas, XV años, bautizos y cumpleaños con sobre animado, QR de Yape/Plin, grupo de WhatsApp para fotos, GPS y confirmación directa a tu celular.',
   },
   '/catalogo': {
     title: 'Guía del Catálogo en Vivo',
-    subtitle: 'Cómo probar los 18 diseños reales antes de pedir',
-    src: '/assets/audio/guia_catalogo.mp3',
+    subtitle: 'Cómo probar los 19 diseños reales antes de pedir',
+    src: '/assets/audio/v2_guia_catalogo.wav',
+    needsBed: true,
     script: 'Filtra por tu evento —Boda, XV años, Bautizo o Cumpleaños— y toca «Probar en vivo» para abrir la invitación real en tu celular. Si tu evento aún no está aquí, accede a la Promo Primer Modelo.',
   },
   '/funciones': {
@@ -42,7 +44,8 @@ export const AUDIO_GUIDES = {
   '/precios': {
     title: 'Guía de Tarifas y Combos',
     subtitle: 'Ahorra hasta S/ 30 con el Combo VIP Full',
-    src: '/assets/audio/guia_precios.mp3',
+    src: '/assets/audio/v2_guia_precios.wav',
+    needsBed: true,
     script: 'Elige tu servicio individual o ahorra con el Combo Dúo a 100 soles y el Combo VIP Full con web, video y música personalizada a 110 soles. Usa el cotizador y envía tu pedido listo por WhatsApp.',
   },
   '/primer-modelo': {
@@ -60,7 +63,7 @@ export const AUDIO_GUIDES = {
 };
 
 export const CATEGORIES = [
-  { id: 'all', label: 'Todo (18)' },
+  { id: 'all', label: 'Todo (19)' },
   { id: 'bodas', label: 'Bodas' },
   { id: 'xv', label: 'XV años' },
   { id: 'bautizos', label: 'Bautizos' },
@@ -68,7 +71,7 @@ export const CATEGORIES = [
   { id: 'otros', label: 'Más modelos' },
   { id: 'graduaciones', label: 'Graduaciones ★', isPromo: true },
   { id: 'misas', label: 'Misas y Honras ★', isPromo: true },
-  { id: 'babyshower', label: 'Baby Shower ★', isPromo: true },
+  { id: 'babyshower', label: 'Baby Shower' },
   { id: 'comunion', label: '1.ª Comunión ★', isPromo: true },
   { id: 'aniversarios', label: 'Aniversarios ★', isPromo: true },
   { id: 'corporativos', label: 'Corporativos ★', isPromo: true },
@@ -83,6 +86,7 @@ export const PROJECTS = [
   { id: 'xv-camila', title: 'XV años de Camila', category: 'xv', categoryLabel: 'XV años', tag: 'Elegante', url: 'https://15-de-camila.netlify.app/', img: '/assets/card_xv_azul.webp', styleNote: 'Estilo azul noche y dorado con confirmación a WhatsApp', featured: false },
   { id: 'xv-arlene-dafne', title: 'XV años de Arlene Dafne', category: 'xv', categoryLabel: 'XV años', tag: 'Moderno', url: 'https://invitacion-de-15-arlene-dafne.netlify.app/', img: '/assets/card_xv_lila.webp', styleNote: 'Paleta lila floral con itinerario y ubicación exacta', featured: false },
   { id: 'xv-evelyn', title: 'XV años de Evelyn', category: 'xv', categoryLabel: 'XV años', tag: 'Nuevo', url: 'https://15-de-evelyn.vercel.app/', img: '/assets/card_xv_evelyn.webp', styleNote: 'Gala dorada champagne con música, galería y confirmación', featured: true },
+  { id: 'baby-shower-regalos-vivo', title: 'Baby Shower · Regalos en Vivo', category: 'babyshower', categoryLabel: 'Baby Shower', tag: 'Sistema S/ 90', url: 'https://invitacion-beby-shower.vercel.app/', img: '/assets/card_baby_shower.webp', styleNote: 'Incluye Sistema de Regalos en Tiempo Real (S/ 90) · Web base desde S/ 70', featured: true },
   { id: 'bautizo-italo-gael', title: 'Bautizo de Italo Gael', category: 'bautizos', categoryLabel: 'Bautizo', tag: 'Tierno', url: 'https://bautizo-italo-gael.netlify.app/', img: '/assets/card_bautizo.webp', styleNote: 'Diseño angelical en tonos crema y dorado', featured: true },
   { id: 'cumple-endrick-safari', title: 'Endrick Gael · 2 añitos y Cortapelo', category: 'cumpleanos', categoryLabel: 'Cumpleaños', tag: 'Infantil', url: 'https://invitacion-endrick-safari.vercel.app/', img: '/assets/card_cumple_safari.webp', styleNote: 'Temática safari infantil con mapa, QR y padrinos', featured: true },
   { id: 'cumple-hulk', title: 'Cumpleaños Florencio Cupé "Hulk"', category: 'cumpleanos', categoryLabel: 'Cumpleaños', tag: 'Homenaje', url: 'https://invitacion-hulk.vercel.app/', img: '/assets/card_cumple_rustico.webp', styleNote: 'Edición campestre y gallera personalizada al 100%', featured: false },
@@ -107,7 +111,7 @@ export const CUSTOM_EVENTS = [
 ];
 
 export const FAQS = [
-  { q: '¿Cuáles son los precios exactos y qué incluyen los combos?', a: 'La Invitación Web Interactiva cuesta S/ 70, el Video Invitación MP4 3D cuesta S/ 50 y la Música Personalizada cuesta S/ 20. Con el Combo Dúo (Web + Video) pagas S/ 100 y con el Combo VIP Full (Web + Video + Música) pagas S/ 110 (ahorras S/ 30). Las muestras de videos MP4 se envían al privado por WhatsApp.' },
+  { q: '¿Cuáles son los precios exactos y qué incluyen los combos?', a: 'La Invitación Web Interactiva cuesta desde S/ 70 (o S/ 90 si incluyes el Sistema de Regalos en Vivo, ideal para Baby Shower o Bodas para que no se repitan regalos), el Video Invitación MP4 3D cuesta S/ 50 y la Música Personalizada cuesta S/ 20. Con el Combo Dúo (Web + Video) pagas S/ 100 y con el Combo VIP Full (Web + Video + Música) pagas S/ 110 (ahorras S/ 30). Las muestras de videos MP4 se envían al privado por WhatsApp.' },
   { q: '¿Cómo funciona la Promo «Sé nuestro Primer Modelo» (S/ 50, S/ 40, S/ 10 o todo a S/ 80)?', a: 'Si tu evento aún no tiene ejemplo en vivo en el catálogo (graduaciones, misas de honras, baby shower, primera comunión, aniversarios de bodas, pedidas de mano, corporativos, etc.) y te atreves a estrenar la categoría, accedes a Web S/ 50, Video MP4 S/ 40, Música S/ 10 o el Pack Completo de los 3 por solo S/ 80.', highlight: true },
   { q: '¿Pueden incluir mi QR de Yape/Plin y un QR para que me manden fotos del evento?', a: '¡Sí, viene incluido en la Invitación Web Interactiva! Colocamos tu mesa de regalos con QR de Yape/Plin descargable y un QR o enlace directo a tu grupo de WhatsApp para que tus invitados suban todas sus fotos y videos.' },
   { q: '¿En cuánto tiempo entregan mi invitación web o video 3D?', a: 'La entrega estándar es de 24 a 48 horas hábiles una vez que nos envías tus datos y fotos. Si tu evento es urgente, coordinamos entrega exprés por WhatsApp.' },
